@@ -1,2 +1,2 @@
 
-* In a cargo warehouse facitlity warehouse facility daily thousands of various shape and sized boxes are moved.The warehouse manager is looking for automating the processs of moving the boxes from conveyer to respective bins or vice versa based on certain parameters.
+* In a cargo warehouse facitlity daily thousands of various shape and sized boxes are moved.The warehouse manager is looking for automating the processs of moving the boxes from conveyer to respective bins or vice versa based on certain parameters.
