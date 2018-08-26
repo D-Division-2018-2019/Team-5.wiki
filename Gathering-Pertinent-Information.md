@@ -6,5 +6,9 @@ Different types of pick and place robots are available in marked based on factor
 
 Controlled by various means through [Bluetooth](https://www.instructables.com/id/Pick-and-Place-App-Control-Robot/),Remote Controls as well as some of them are [Path Driven](https://youtu.be/V5EsC3GCl0k) .
 
-
+### Pick and place robot in USS America
 ![PICK AND PLACE ROBOT](https://upload.wikimedia.org/wikipedia/commons/b/b6/EOD_keeps_skills_sharp_aboard_USS_America_140723-M-HB658-097.jpg)
+
+## Pick and place robots are widely used in sectors mentioned below:-
+* ### Foundry
+![Foundry](https://upload.wikimedia.org/wikipedia/commons/8/8a/Automation_of_foundry_with_robot.jpg)
