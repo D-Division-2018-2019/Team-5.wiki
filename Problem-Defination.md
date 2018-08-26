@@ -27,6 +27,8 @@ Sl No.| Questions such as | This question helps the designer to |
 3. Portability
 4. Speed
 
+## Pair-wise Comparison Chart
+
 Objectives|Battery Capacity|Package Safety | Portability | Speed |Score|
 ----------|----------------|---------------|-------------|-------|-----|
 Battery Capacity|****|0|1|1|2|
