@@ -25,4 +25,6 @@ Helps in making the automobile manufacturing process more easier.
 
 * ### [Packaging](https://youtu.be/-qeRjqGRA1Y)
 
+![FOOD PACKAGING](https://sc02.alicdn.com/kf/HTB1YhPkHFXXXXcaXVXXq6xXFXXXo/KD-R-Guagndong-KENDY-delta-robot-arm.jpg_350x350.jpg)
+
 Pick and place robots are used in packaging of various products like cosmetics, food products etc.
