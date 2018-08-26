@@ -22,3 +22,7 @@ Helps in making the automobile manufacturing process more easier.
 
 * ### Cargo
 ![CARGO](https://theloadstar.co.uk/wp-content/uploads//avianca-Equinos-baja-680x0-c-default.jpg)
+
+* ### [Packaging](https://youtu.be/-qeRjqGRA1Y)
+
+Pick and place robots are used in packaging of various products like cosmetics, food products etc.
