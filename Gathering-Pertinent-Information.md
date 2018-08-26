@@ -70,6 +70,8 @@ Pick and place robots are used in packaging of various products like cosmetics, 
 * ## Market Solutions available:
 
  Various Solutions are available in market for applications of pick and place robots , with a wide range of applications from food packaging to USS Navy Operations ,Pick and place robots have been proven as a boon to mankind,however there are some flaws in its design like there is no proper arm design or a placing container that can handle delicate or small spherical parcels . Pick and Place robots available in market are costly as well as not usable in small factories or places dealing with delicate articles.Where as a small and cheap design will be usefull for small tasks like placing small balls (eg.TABLE TENNIS BALLS) as well as they can be easily studied by school and college students.
+
+* ## Cost
   
 ## References
 1.(https://www.instructables.com/id/Pick-and-Place-App-Control-Robot/)
