@@ -35,3 +35,22 @@ Battery Capacity|****|0|1|1|2|
 Package Safety|1|****|1|1|3|
 Portability|0|0|****|0|0|
 Speed|0|0|1|****|1|
+
+### Definition on Objectives
+
+The machine must assure safety of the package and it should offer good battery life with a short operation time.
+
+### Definition on constraints
+
+The machine must be automatic equipped with a Colour sensor /Night vision, the distance between pickup can and placing address will be around 20cm and the project cost should not exceed above 4000Rs.
+
+### Definition on Functions
+
+Machine should pick up one parcel at a time as well as the machine should automatically sort different types of balls
+
+## Problem Definition
+
+The machine must assure safety of the package and it should offer good battery life with a short operation time,as well as the machine must be equipped with a colour sensor/Night vision , the distance between pickup can and placing address will be around 20cm ant the project cost should not exceed above 4000Rs.,please note that the machine should pick up one parcel at a time as well as the machine should sort different types of balls automatically.
+
+
+
