@@ -45,9 +45,8 @@ Pick and place robots are used in packaging of various products like cosmetics, 
 
  Various Solutions are available in market for our Need Statement 
  
- ![Pick and place prototype](https://cdn.pixabay.com/photo/2016/11/29/11/31/cybernetics-1869205_960_720.jpg)
-
-Above picture is a prototype of a pick and place robot
+ 
+ 
 
 
    
