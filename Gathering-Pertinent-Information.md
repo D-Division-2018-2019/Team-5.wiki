@@ -32,3 +32,6 @@ Pick and place robots are used in packaging of various products like cosmetics, 
 * ##  List of Components Required
    Sl.No|Components or Parts used|Mechanism/working Principle Identified|Links       |
    -----|------------------------|--------------------------------------|------------|
+   1|Arduino Uno|It is a microchip| |
+   2|Bluetooth hc-05|
+   
