@@ -12,4 +12,5 @@ Controlled by various means through [Bluetooth](https://www.instructables.com/id
 ## Pick and place robots are widely used in sectors mentioned below:-
 * ### Foundry
 ![Foundry](https://upload.wikimedia.org/wikipedia/commons/8/8a/Automation_of_foundry_with_robot.jpg)
+
 Pick and Place robots are used in foundries for placing superheated metal.
