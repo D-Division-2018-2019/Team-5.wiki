@@ -14,3 +14,6 @@ Controlled by various means through [Bluetooth](https://www.instructables.com/id
 ![Foundry](https://upload.wikimedia.org/wikipedia/commons/8/8a/Automation_of_foundry_with_robot.jpg)
 
 Pick and Place robots are used in foundries for placing superheated metal.
+
+* ### Automobile
+*![USED IN CAR MANUFACTURING PROCESS](https://commons.wikimedia.org/wiki/File:Geely_assembly_line_in_Beilun,_Ningbo.JPG)
