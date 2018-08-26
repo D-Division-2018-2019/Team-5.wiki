@@ -3,7 +3,7 @@
 
 * Designers: Satwik P Siddanagoudar (401), Hassan M Shaikh (402), Ajinkya Atul Shinde (406), Swaraj (428).
 
-* Clients: Prof.Sanjeev Kavala
+* Clients: Prof.Sanjeev Kavale
 
 * Users: Warehouse Workers
 
