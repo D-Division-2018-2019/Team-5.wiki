@@ -73,22 +73,39 @@ Pick and place robots are used in packaging of various products like cosmetics, 
   
 ## References
 1.(https://www.instructables.com/id/Pick-and-Place-App-Control-Robot/)
+
 2.(https://youtu.be/V5EsC3GCl0k)
+
 3.(https://upload.wikimedia.org/wikipedia/commons/b/b6/EOD_keeps_skills_sharp_aboard_USS_America_140723-M-HB658-097.jpg)
+
 4.(https://upload.wikimedia.org/wikipedia/commons/8/8a/Automation_of_foundry_with_robot.jpg)
+
 5.(https://youtu.be/8_lfxPI5ObM)
+
 6.(https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Geely_assembly_line_in_Beilun%2C_Ningbo.JPG/1200px-Geely_assembly_line_in_Beilun%2C_Ningbo.JPG)
+
 7.(https://theloadstar.co.uk/wp-content/uploads//avianca-Equinos-baja-680x0-c-default.jpg)
+
 8.(https://youtu.be/-qeRjqGRA1Y)
+
 9.(https://sc02.alicdn.com/kf/HTB1YhPkHFXXXXcaXVXXq6xXFXXXo/KD-R-Guagndong-KENDY-delta-robot-arm.jpg_350x350.jpg)
+
 10.(https://www.instructables.com/id/Pick-and-Place-App-Control-Robot/)
+
 11.(https://youtu.be/5DF0G3qc4DY)
+
 12.(https://youtu.be/0q97wHghIIA)
+
 13.(https://youtu.be/8Fh4z7WfzBw)
+
 14.(https://youtu.be/kLvlf9kiry4)
+
 15.https://store.arduino.cc/usa/arduino-uno-rev3/ 
+
 16.https://searchnetworking.techtarget.com/definition/master-slave
+
 17.https://khkgears.net/new/spur_gears.html
+
 
 
    
