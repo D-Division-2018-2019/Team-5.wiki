@@ -34,4 +34,14 @@ Pick and place robots are used in packaging of various products like cosmetics, 
    -----|------------------------|--------------------------------------|------------|
    1|Arduino Uno|It is a microchip| |
    2|Bluetooth hc-05|Works on master/slave communication principle|https://searchnetworking.techtarget.com/definition/master-slave|
+   3|Breadboard|Basic electronic assembly of the robot| |
+   4|Spur Gears| ||
+   5|A D.C. Battery | |
+   6|D.C Motors|||
+   7|Gripper|Holds the package properly||
+   8|Bearings| | |
+
+* ## Market Solutions available:
+
+ Various Solutions are available in market 
    
