@@ -52,7 +52,7 @@ Pick and place robots are used in packaging of various products like cosmetics, 
 
 * [Android Mobile Phone Controlled Bluetooth Pick and Place Robot](https://youtu.be/8Fh4z7WfzBw)
 
-* [Make RC Robotic arm form cardboard and DC motor - Simple JCB Hydraulic ](https://youtu.be/La3tvF5bZNo)
+* [Make RC Robotic arm form cardboard and DC motor - Simple JCB Hydraulic](https://youtu.be/kLvlf9kiry4)
 
 
 * ##  List of Components Required
