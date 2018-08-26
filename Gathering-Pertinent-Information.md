@@ -1,4 +1,4 @@
-# Pick and Place Robot
+1. 1. 1. 1. 1. # Pick and Place Robot
  Pick and Place robots have helped to a great extent.Usage varying from picking up a small ball to huge car windshield,it helps to simplify manufacturing as well as sorting of any product.
 Different types of pick and place robots are available in marked based on factors like
 * Size Detection
@@ -47,16 +47,15 @@ Pick and place robots are used in packaging of various products like cosmetics, 
  
  
 * ## Advantages:
- a) It increases productivity and flexibility of the industries.
- b) It requires super human ability to repeat the same work again and again for many hours with exactly the same precision but the use of this robot makes all that stuff easier.
- c) Because of their small size and lightweight robot design, these robots can be easily deployed in applications in tight space conditions.
- d) They have easy programming and a fast average setup time.
- e) They occupy less volume but rearrange large goods, also they wouldn't be cost effective.
- f) Moving the pick and place robots to different places is fast and easy, giving you the ability to use a same robot for different tasks.
- g) The robot is able to re-use programs for recurrent tasks.
- h) It increases your prestige, as you set yourself at the cutting edge of your industry and wow your customers when they come to see you. As a marketing tool robots are fantastic, boost your brand image.
- i) Typically people have to have breaks, get distracted and after time attention and pace slows.
-with a robot it can work 24/7, and keeps running at 100%. typically if you replace one person on a key process in a production line with a robot the output increases by 40% in the same working hours just because a robot has more stamina and never stops. Robots also don't take holidays or have unexpected days off sick. 
+ 1.  It increases productivity and flexibility of the industries.
+ 2.  It requires super human ability to repeat the same work again and again for many hours with exactly the same precision but the use of this robot makes all that stuff easier.
+ 3.  Because of their small size and lightweight robot design, these robots can be easily deployed in applications in tight space conditions.
+ 4.  They have easy programming and a fast average setup time.
+ 5.  They occupy less volume but rearrange large goods, also they wouldn't be cost effective.
+ 6.  Moving the pick and place robots to different places is fast and easy, giving you the ability to use a same robot for different tasks.
+ 7.  The robot is able to re-use programs for recurrent tasks.
+ 8.  It increases your prestige, as you set yourself at the cutting edge of your industry and wow your customers when they come to see you. As a marketing tool robots are fantastic, boost your brand image.
+ 9.  Typically people have to have breaks, get distracted and after time attention and pace slows. With a robot it can work 24/7, and keeps running at 100%. typically if you replace one person on a key process in a production line with a robot the output increases by 40% in the same working hours just because a robot has more stamina and never stops. Robots also don't take holidays or have unexpected days off sick. 
 
 
    
