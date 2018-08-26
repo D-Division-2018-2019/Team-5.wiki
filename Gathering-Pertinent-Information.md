@@ -44,8 +44,11 @@ Pick and place robots are used in packaging of various products like cosmetics, 
 
 * ## DIY Projects available:
 https://youtu.be/5DF0G3qc4DY
+.
 https://youtu.be/0q97wHghIIA
+.
 https://youtu.be/8Fh4z7WfzBw
+.
 https://youtu.be/kLvlf9kiry4
 
 * ##  List of Components Required
