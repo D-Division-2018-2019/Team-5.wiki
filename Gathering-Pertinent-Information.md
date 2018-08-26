@@ -43,13 +43,17 @@ Helps in making the automobile manufacturing process more easier.
 Pick and place robots are used in packaging of various products like cosmetics, food products etc.
 
 * ## DIY Projects available:
-How to make Robotic Arm at home,pick and place type https://youtu.be/Fv2ZdndEfW4
 
-How does a pick and place robot works :Robozz Lab https://youtu.be/0q97wHghIIA
+* [Pick And Place Robot](https://www.instructables.com/id/Pick-and-Place-App-Control-Robot/)
 
-Android Mobile Phone Controlled Bluetooth Pick and Place Robot https://youtu.be/8Fh4z7WfzBw
+* [How to make Pick and Place Robot at Home](https://youtu.be/5DF0G3qc4DY)
 
-Make RC Robotic arm from cardboard and DC motor https://youtu.be/kLvlf9kiry4
+* [How does a pick and place robot works:Rozz Lab](https://youtu.be/0q97wHghIIA)
+
+* [Android Mobile Phone Controlled Bluetooth Pick and Place Robot](https://youtu.be/8Fh4z7WfzBw)
+
+* [Make RC Robotic arm form cardboard and DC motor - Simple JCB Hydraulic ](https://youtu.be/La3tvF5bZNo)
+
 
 * ##  List of Components Required
    Sl.No|Components or Parts used|Mechanism/working Principle Identified|Links       |
