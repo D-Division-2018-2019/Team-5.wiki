@@ -4,7 +4,7 @@ Different types of pick and place robots are available in marked based on factor
 * Size Detection
 * Colour Detection 
 
-Controlled by various means through [Bluetooth](https://www.instructables.com/id/Pick-and-Place-App-Control-Robot/),Remote Controls as well as some of them are [Path Driven](https://youtu.be/V5EsC3GCl0k) .
+Controlled by various means through [Bluetooth][1](https://www.instructables.com/id/Pick-and-Place-App-Control-Robot/),Remote Controls as well as some of them are [Path Driven][2](https://youtu.be/V5EsC3GCl0k) .
 
 
 ## Advantages:
@@ -71,6 +71,8 @@ Pick and place robots are used in packaging of various products like cosmetics, 
 
  Various Solutions are available in market for applications of pick and place robots , with a wide range of applications from food packaging to USS Navy Operations ,Pick and place robots have been proven as a boon to mankind,however there are some flaws in its design like there is no proper arm design or a placing container that can handle delicate or small spherical parcels . Pick and Place robots available in market are costly as well as not usable in small factories or places dealing with delicate articles.Where as a small and cheap design will be usefull for small tasks like placing small balls (eg.TABLE TENNIS BALLS) as well as they can be easily studied by school and college students.
   
-
+## References
+1.(https://www.instructables.com/id/Pick-and-Place-App-Control-Robot/)
+2.(https://youtu.be/V5EsC3GCl0k)
 
    
