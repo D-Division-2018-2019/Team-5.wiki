@@ -7,7 +7,7 @@ Different types of pick and place robots are available in marked based on factor
 Controlled by various means through [Bluetooth](https://www.instructables.com/id/Pick-and-Place-App-Control-Robot/),Remote Controls as well as some of them are [Path Driven](https://youtu.be/V5EsC3GCl0k) .
 
 
-* ## Advantages:
+## Advantages:
  1.  It increases productivity and flexibility of the industries.
  2.  It requires super human ability to repeat the same work again and again for many hours with exactly the same precision but the use of this robot makes all that stuff easier.
  3.  Because of their small size and lightweight robot design, these robots can be easily deployed in applications in tight space conditions.
