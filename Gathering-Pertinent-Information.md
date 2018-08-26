@@ -42,10 +42,13 @@ Helps in making the automobile manufacturing process more easier.
 
 Pick and place robots are used in packaging of various products like cosmetics, food products etc.
 
+* ## DIY Projects available:
+
+
 * ##  List of Components Required
    Sl.No|Components or Parts used|Mechanism/working Principle Identified|Links       |
    -----|------------------------|--------------------------------------|------------|
-   1|Arduino Uno|It is a microchip| |
+   1|Arduino Uno|It is a microchip|https://store.arduino.cc/usa/arduino-uno-rev3/ |
    2|Bluetooth hc-05|Works on master/slave communication principle|https://searchnetworking.techtarget.com/definition/master-slave|
    3|Breadboard|Basic electronic assembly of the robot| |
    4|Spur Gears| ||
@@ -56,8 +59,7 @@ Pick and place robots are used in packaging of various products like cosmetics, 
 
 * ## Market Solutions available:
 
- Various Solutions are available in market for our Need Statement 
- 
+ Various Solutions are available in market for applications of pick and place robots , with a wide range of applications from food packaging to USS Navy Operations ,Pick and place robots have been proven as a boon to mankind,however there are some flaws in its design like there is no proper arm design or a placing container that can handle delicate or small spherical parcels . Pick and Place robots available in market are costly as well as not usable in small factories or places dealing with delicate articles.Where as a small and cheap design will be usefull for small tasks like placing small balls (eg.TABLE TENNIS BALLS) as well as they can be easily studied by school and college students.
   
 
 
