@@ -3,3 +3,6 @@
 Different types of pick and place robots are available in marked based on factors like
 * Size Detection
 * Colour Detection 
+
+
+![PICK AND PLACE ROBOT](https://upload.wikimedia.org/wikipedia/commons/b/b6/EOD_keeps_skills_sharp_aboard_USS_America_140723-M-HB658-097.jpg)
