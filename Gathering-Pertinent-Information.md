@@ -1,0 +1,2 @@
+# _Pick and Place Robot_
+        Pick and Place robots have helped to a great extent.Usage varying from picking up a small ball to huge car windshield,it helps to simplify manufacturing as well as sorting of any product.
