@@ -51,6 +51,7 @@ This machine is arduino controlled by an app through a mobile through bluetooth 
 2 wheels and a gripped arm. It is already being used in industries in large scale which makes work much more easier.
 
 * How to make Pick and Place Robot at Home[11](https://youtu.be/5DF0G3qc4DY)
+
 This machine made completely on hydraulic process using shafts, gears, high torque DC motor, gripper for lifting the objects which are easily fixed and the process is carried out and making it a successful pick and place robot which can carry different objects with different sizes easily from one place to another easily.
 
 * How does a pick and place robot works:Rozz Lab[12](https://youtu.be/0q97wHghIIA)
