@@ -44,15 +44,15 @@ Pick and place robots are used in packaging of various products like cosmetics, 
 
 * ## DIY Projects available:
 
-* [Pick And Place Robot][10](https://www.instructables.com/id/Pick-and-Place-App-Control-Robot/)
+* Pick And Place Robot[10](https://www.instructables.com/id/Pick-and-Place-App-Control-Robot/)
 
-* [How to make Pick and Place Robot at Home][11](https://youtu.be/5DF0G3qc4DY)
+* How to make Pick and Place Robot at Home[11](https://youtu.be/5DF0G3qc4DY)
 
-* [How does a pick and place robot works:Rozz Lab][12](https://youtu.be/0q97wHghIIA)
+* How does a pick and place robot works:Rozz Lab[12](https://youtu.be/0q97wHghIIA)
 
-* [Android Mobile Phone Controlled Bluetooth Pick and Place Robot][13](https://youtu.be/8Fh4z7WfzBw)
+* Android Mobile Phone Controlled Bluetooth Pick and Place Robot[13](https://youtu.be/8Fh4z7WfzBw)
 
-* [Make RC Robotic arm form cardboard and DC motor - Simple JCB Hydraulic][14](https://youtu.be/kLvlf9kiry4)
+* Make RC Robotic arm form cardboard and DC motor - Simple JCB Hydraulic[14](https://youtu.be/kLvlf9kiry4)
 
 
 * ##  List of Components Required
