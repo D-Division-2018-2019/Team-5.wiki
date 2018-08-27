@@ -4,7 +4,7 @@ Different types of pick and place robots are available in marked based on factor
 * Size Detection
 * Colour Detection 
 
-Controlled by various means through [Bluetooth][1](https://www.instructables.com/id/Pick-and-Place-App-Control-Robot/),Remote Controls as well as some of them are [Path Driven][2](https://youtu.be/V5EsC3GCl0k) .
+Controlled by various means through Bluetooth[1](https://www.instructables.com/id/Pick-and-Place-App-Control-Robot/),Remote Controls as well as some of them are Path Driven[2](https://youtu.be/V5EsC3GCl0k) .
 
 
 ## Advantages:
