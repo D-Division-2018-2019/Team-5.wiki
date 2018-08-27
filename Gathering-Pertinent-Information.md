@@ -46,6 +46,10 @@ Pick and place robots are used in packaging of various products like cosmetics, 
 
 * Pick And Place Robot[10](https://www.instructables.com/id/Pick-and-Place-App-Control-Robot/)
 
+This machine helps in picking and placing of things using grippers from once place to another place easily.
+This machine is arduino controlled by an app through a mobile through bluetooth 5.0. This robot consists of
+2 wheels and a gripped arm. It is already being used in industries in large scale which makes work much more easier.
+
 * How to make Pick and Place Robot at Home[11](https://youtu.be/5DF0G3qc4DY)
 
 
