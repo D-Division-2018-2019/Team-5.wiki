@@ -52,6 +52,11 @@ Pick and place robots are used in packaging of various products like cosmetics, 
 
 * How does a pick and place robot works:Rozz Lab[12](https://youtu.be/0q97wHghIIA)
 
+ This machine certainly had the most strong and reliable chassis we have gone through till now,
+ the structure had numerous spur gears connecting the motor and the robotic arm ,however the arm the arm didn't proved
+ to be safe of delicate and small parcels, what we learned from this video is for any machine a basic structural unit
+ makes it more durable as well as reliable.
+
 * Android Mobile Phone Controlled Bluetooth Pick and Place Robot[13](https://youtu.be/8Fh4z7WfzBw)
 
 * Make RC Robotic arm form cardboard and DC motor - Simple JCB Hydraulic[14](https://youtu.be/kLvlf9kiry4)
