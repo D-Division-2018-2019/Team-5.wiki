@@ -48,11 +48,17 @@ Pick and place robots are used in packaging of various products like cosmetics, 
 
 * How to make Pick and Place Robot at Home[11](https://youtu.be/5DF0G3qc4DY)
 
+
+
 * How does a pick and place robot works:Rozz Lab[12](https://youtu.be/0q97wHghIIA)
 
 * Android Mobile Phone Controlled Bluetooth Pick and Place Robot[13](https://youtu.be/8Fh4z7WfzBw)
 
 * Make RC Robotic arm form cardboard and DC motor - Simple JCB Hydraulic[14](https://youtu.be/kLvlf9kiry4)
+
+ In this video we learn that we can make any possible thing from materials available around us,
+ the Youtuber used cardboards, pens and glue for basic structure and hydraulics of the machine.
+ Attaching Dc Motors to the hydraulic's structure,howerver the arm didn't supposed to be that supportive for delicate parcels or spherical parcels. 
 
 
 * ##  List of Components Required
