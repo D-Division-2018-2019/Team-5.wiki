@@ -4,8 +4,7 @@ Different types of pick and place robots are available in marked based on factor
 * Size Detection
 * Colour Detection 
 
-Controlled by various means through [Bluetooth](https://www.instructables.com/id/Pick-and-Place-App-Control-Robot/) [1]  
-  ,Remote Controls as well as some of them are [Path Driven](https://youtu.be/V5EsC3GCl0k) [2].
+Controlled by various means through Bluetooth [[1](https://www.instructables.com/id/Pick-and-Place-App-Control-Robot/) ],Remote Controls as well as some of them are Path Driven[[2](https://youtu.be/V5EsC3GCl0k)].
 
 
 ### Pick and place robot in USS America 🎖 
@@ -38,10 +37,13 @@ For more information visit the link mentioned https://youtu.be/8_lfxPI5ObM
 
 Fig-4 Pick and Place operations for cargo shipping[[4](https://theloadstar.co.uk/wp-content/uploads//avianca-Equinos-baja-680x0-c-default.jpg)]
 
-* ### [Packaging](https://youtu.be/-qeRjqGRA1Y)
+* ### Packaging
 
 ![FOOD PACKAGING](https://sc02.alicdn.com/kf/HTB1YhPkHFXXXXcaXVXXq6xXFXXXo/KD-R-Guagndong-KENDY-delta-robot-arm.jpg_350x350.jpg)
-[8](https://sc02.alicdn.com/kf/HTB1YhPkHFXXXXcaXVXXq6xXFXXXo/KD-R-Guagndong-KENDY-delta-robot-arm.jpg_350x350.jpg)
+
+Fig-5 Pick and Place robot operated in packing facility [[5](https://sc02.alicdn.com/kf/HTB1YhPkHFXXXXcaXVXXq6xXFXXXo/KD-R-Guagndong-KENDY-delta-robot-arm.jpg_350x350.jpg)]
+
+For More information please visit the link mentioned (https://youtu.be/-qeRjqGRA1Y)
 
 Pick and place robots are used in packaging of various products like cosmetics, food products etc.
 
@@ -79,14 +81,14 @@ This machine made completely on hydraulic process using shafts, gears, high torq
 * ##  List of Components Required 🔨 
    Sl.No|Components or Parts used|Mechanism/working Principle Identified|Links       |
    -----|------------------------|--------------------------------------|------------|
-   1|Arduino Uno|It is a microchip|[15]https://store.arduino.cc/usa/arduino-uno-rev3/ |
-   2|Bluetooth hc-05|Works on master/slave communication principle|[16]https://searchnetworking.techtarget.com/definition/master-slave|
+   1|Arduino Uno|It is a microchip|https://store.arduino.cc/usa/arduino-uno-rev3/ |
+   2|Bluetooth hc-05|Works on master/slave communication principle|https://searchnetworking.techtarget.com/definition/master-slave|
    3|Breadboard|Basic electronic assembly of the robot| |
-   4|Spur Gears| |[17]https://khkgears.net/new/spur_gears.html|
+   4|Spur Gears| |https://khkgears.net/new/spur_gears.html|
    5|D.C. Battery |Power Supply |
    6|D.C Motors|||
    7|Gripper|Holds the package properly||
-   8|Bearings|Rotates the arm smoothly |[18]https://en.wikipedia.org/wiki/Bearing_%28mechanical%29 |
+   8|Bearings|Rotates the arm smoothly |https://en.wikipedia.org/wiki/Bearing_%28mechanical%29 |
 
 * ## Market Solutions Available: 👍👎  
 
@@ -104,8 +106,9 @@ Sl No.|Commodity | Online Price Range| Retail Price Range|
 6|D.C.Motors|150|300|
 7|Gripper|---|200-500|
 8|Bearings|299-950|350-1200|
-9|Misc|1000|1000|
-10|Total|3300-4774|4089-6649|
+9|Sensor|
+10|Misc|1000|1000|
+11|Total|3300-4774|4089-6649|
 
 
 ## References 📖 
