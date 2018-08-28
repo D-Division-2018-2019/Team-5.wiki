@@ -6,7 +6,9 @@ Different types of pick and place robots are available in marked based on factor
 
 Controlled by various means through 
 1.Bluetooth [[1](https://www.instructables.com/id/Pick-and-Place-App-Control-Robot/) ]
+
 2.Remote Controls  
+
 3.Path Driven[[2](https://youtu.be/V5EsC3GCl0k)].
 
 
