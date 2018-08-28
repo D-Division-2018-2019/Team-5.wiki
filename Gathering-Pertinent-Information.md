@@ -147,7 +147,7 @@ This robot is controlled by vacuum which  helps in picking up the biscuits from 
 
 For more information please visit the link mentioned
 
-[[20](https://www.youtube.com/watch?v=4ShaZYyImwU)]
+[[20](https://www.youtube.com/watch?v=aShaZYylmwU)]
 
 ## Cost 🔢 5
 
@@ -203,4 +203,6 @@ Sl No.|Commodity | Online Price Range| Retail Price Range|
 
 [18].Omron Automation-Americas (July 10 ,2015)Omron Delta Robot Pick and Place System Solution, Retrieved from https://www.youtube.com/watch?v=ocqYae93YuE
 
-[19]
+[19].FANUC America Corporation ( September 2,2016) Automated Bottled Pallet Unloader with FANUC Pick and Place Robot-Clear Automation, Retrieved from https://www.youtube.com/watch?v=qwbDX58FVFM
+
+[20].Gerhard Schubert GmbH Verpackungsmaschinen (February 14,2017) Pick and Place packaging line from Schubert loads biscuits into trays https://www.youtube.com/watch?v=aShaZYylmwU  
