@@ -4,13 +4,16 @@ Different types of pick and place robots are available in marked based on factor
 * Size Detection
 * Colour Detection 
 
-Controlled by various means through Bluetooth [[1](https://www.instructables.com/id/Pick-and-Place-App-Control-Robot/) ],Remote Controls as well as some of them are Path Driven[[2](https://youtu.be/V5EsC3GCl0k)].
+Controlled by various means through 
+1.Bluetooth [[1](https://www.instructables.com/id/Pick-and-Place-App-Control-Robot/) ]
+2.Remote Controls  
+3.Path Driven[[2](https://youtu.be/V5EsC3GCl0k)].
 
 
 ### Pick and place robot in USS America 🎖 
 ![PICK AND PLACE ROBOT](https://upload.wikimedia.org/wikipedia/commons/b/b6/EOD_keeps_skills_sharp_aboard_USS_America_140723-M-HB658-097.jpg)
                                           Fig-1 Pick and place robot in USS 
-[[1](https://upload.wikimedia.org/wikipedia/commons/b/b6/EOD_keeps_skills_sharp_aboard_USS_America_140723-M-HB658-097.jpg)]
+[[3](https://upload.wikimedia.org/wikipedia/commons/b/b6/EOD_keeps_skills_sharp_aboard_USS_America_140723-M-HB658-097.jpg)]
 
 ## Pick and place robots are widely used in sectors mentioned below:-
 * ### Foundry  
@@ -18,14 +21,14 @@ Controlled by various means through Bluetooth [[1](https://www.instructables.com
 ![Foundry](https://upload.wikimedia.org/wikipedia/commons/8/8a/Automation_of_foundry_with_robot.jpg)
                                        
  Fig-2 Pick and place robot in a foundry
-[[2](https://upload.wikimedia.org/wikipedia/commons/8/8a/Automation_of_foundry_with_robot.jpg)]
+[[4](https://upload.wikimedia.org/wikipedia/commons/8/8a/Automation_of_foundry_with_robot.jpg)]
 
 Pick and Place robots are used in foundries for placing superheated metal.
 
 * ### Automobile 
 ![USED IN CAR MANUFACTURING PROCESS](https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Geely_assembly_line_in_Beilun%2C_Ningbo.JPG/1200px-Geely_assembly_line_in_Beilun%2C_Ningbo.JPG)
 
-Fig-3 Pick and place robot used in picking car chassis [[3](https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Geely_assembly_line_in_Beilun%2C_Ningbo.JPG/1200px-Geely_assembly_line_in_Beilun%2C_Ningbo.JPG)]
+Fig-3 Pick and place robot used in picking car chassis [[5](https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Geely_assembly_line_in_Beilun%2C_Ningbo.JPG/1200px-Geely_assembly_line_in_Beilun%2C_Ningbo.JPG)]
 
 Helps in making the automobile manufacturing process more easier.
 
@@ -35,13 +38,13 @@ For more information visit the link mentioned https://youtu.be/8_lfxPI5ObM
 
 ![CARGO](https://theloadstar.co.uk/wp-content/uploads//avianca-Equinos-baja-680x0-c-default.jpg)
 
-Fig-4 Pick and Place operations for cargo shipping[[4](https://theloadstar.co.uk/wp-content/uploads//avianca-Equinos-baja-680x0-c-default.jpg)]
+Fig-4 Pick and Place operations for cargo shipping[[6](https://theloadstar.co.uk/wp-content/uploads//avianca-Equinos-baja-680x0-c-default.jpg)]
 
 * ### Packaging
 
 ![FOOD PACKAGING](https://sc02.alicdn.com/kf/HTB1YhPkHFXXXXcaXVXXq6xXFXXXo/KD-R-Guagndong-KENDY-delta-robot-arm.jpg_350x350.jpg)
 
-Fig-5 Pick and Place robot operated in packing facility [[5](https://sc02.alicdn.com/kf/HTB1YhPkHFXXXXcaXVXXq6xXFXXXo/KD-R-Guagndong-KENDY-delta-robot-arm.jpg_350x350.jpg)]
+Fig-5 Pick and Place robot operated in packing facility [[7](https://sc02.alicdn.com/kf/HTB1YhPkHFXXXXcaXVXXq6xXFXXXo/KD-R-Guagndong-KENDY-delta-robot-arm.jpg_350x350.jpg)]
 
 For More information please visit the link mentioned (https://youtu.be/-qeRjqGRA1Y)
 
