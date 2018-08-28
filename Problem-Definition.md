@@ -3,7 +3,7 @@
 
 * Need Statement : Pick and Place robot.
 
-* Designers: Satwik P Siddanagoudar (401), Hassan M Shaikh (402), Ajinkya Atul Shinde (406), Swaraj (428).
+* Designers: Satwik P Siddanagoudar (401), Hassan M Shaikh (402), Ajinkya A Shinde (406), Swaraj S Ukamanal (428).
 
 * Clients: Prof.Sanjeev Kavale
 
