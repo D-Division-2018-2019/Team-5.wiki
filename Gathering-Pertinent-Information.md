@@ -134,7 +134,7 @@ For more information please visit the link mentioned
 
 * ### Automated bottle pallet unloader 🤖 : 
  
- This robot is known as fully automated bottle pallet unloader which is used for quick unloading of bottles. It automatically picks up the bottles from the base with the help of the sensor and places it in pucks for filling.
+ This robot is known as fully automated bottle pallet unloader which is used for quick unloading of bottles. It automatically picks up the bottles from the base with the help of the sensor and places it in pucks for filling.It is known for its fast work.
 
 For more information please visit the link mentioned 
 
@@ -142,7 +142,7 @@ For more information please visit the link mentioned
 
 * ###  Gerhard Schubert robot 🤖
 
-This robot is controlled by vacuum which  helps in picking up the biscuits from the tray and place it in the packaging bag with the help of the sensors. This is highly used in food manufacturing companies .
+This robot is controlled by vacuum which  helps in picking up the biscuits from the tray and place it in the packaging bag with the help of the sensors. This is highly used in food manufacturing companies. This robot is known for its accuracy in sensing the objects.
 
 For more information please visit the link mentioned
 
