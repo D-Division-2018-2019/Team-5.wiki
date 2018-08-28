@@ -101,7 +101,43 @@ This machine made completely on hydraulic process using shafts, gears, high torq
 
  Various Solutions are available in market for applications of pick and place robots , with a wide range of applications from food packaging to USS Navy Operations ,Pick and place robots have been proven as a boon to mankind,however there are some flaws in its design like there is no proper arm design or a placing container that can handle delicate or small spherical parcels . Pick and Place robots available in market are costly as well as not usable in small factories or places dealing with delicate articles.Where as a small and cheap design will be usefull for small tasks like placing small balls (eg.TABLE TENNIS BALLS) as well as they can be easily studied by school and college students.
 
- ## Cost 🔢 
+ ## Solutions available
+
+* ### Direct Solutions:
+
+### Articulated Robot 🤖 : 
+
+This is the robot which is highly being used in top most industries. This robot is specially designed for high speed picking and placing the objects. It has a payload of 4 kg which is easy to integrate in confined spaces . This robot is multi-functional as it can even assemble the objects. It can pick an object as far as of 550 mm. This robot has made work more easy in most of the industries.
+
+For More Information please visit the link mentioned 
+
+[[15](http://www.directindustry.com/prod/fanuc-europe-corporation/product-32007-1595005.html)]
+
+### 6 Axis Handling Robot 🤖 : 
+
+This is a articulated robot which is known as the best in the shelf-mounted robotic performance class. This robot is highly used in industries. It is known for its accuracy and stiffness. This robot has a payload of different weights such as 120 kg , 150 kg , 210 kg, etc. It does various types of functions such as  handling, palatalizing, pick-and-place, packaging, loading, cutting, for welding, finishing, inspection, for assembly  etc.
+
+For more information please visit the link mentioned 
+
+[[16](http://www.directindustry.com/prod/kuka-roboter-gmbh/product-17587-1272377.html)] 
+
+* ### Omron Delta Robot 🤖 : 
+
+This robot is used for picking and small product by sensing it which can complete up to 200 cycles per minute. It is one of the fastest integrated pick and place robot in its configurations. It can also be synchronized with several conveyor belts for instant pick and place operations.
+
+For more information please visit the link mentioned 
+
+[[17](https://www.youtube.com/watch?v=ocqYae93YuE)]
+
+* ### Automated bottle pallet unloader 🤖 : 
+ 
+ This robot is known as fully automated bottle pallet unloader which is used for quick unloading of bottles. It automatically picks up the bottles from the base with the help of the sensor and places it in pucks for filling.
+For more information please visit the link mentioned 
+
+[[18](https://www.youtube.com/watch?v=qwbDX58FVFM)]
+
+* ### 
+## Cost 🔢 5
 
 Sl No.|Commodity | Online Price Range| Retail Price Range| 
 ------|----------|-------------------|--------------------|  
