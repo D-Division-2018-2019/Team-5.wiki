@@ -121,7 +121,7 @@ For more information please visit the link mentioned
 
 [[16](http://www.directindustry.com/prod/kuka-roboter-gmbh/product-17587-1272377.html)] 
 
-* ### Omron Delta Robot 🤖 : 
+### Omron Delta Robot 🤖 : 
 
 This robot is used for picking and small product by sensing it which can complete up to 200 cycles per minute. It is one of the fastest integrated pick and place robot in its configurations. It can also be synchronized with several conveyor belts for instant pick and place operations.
 
@@ -132,10 +132,11 @@ For more information please visit the link mentioned
 * ### Automated bottle pallet unloader 🤖 : 
  
  This robot is known as fully automated bottle pallet unloader which is used for quick unloading of bottles. It automatically picks up the bottles from the base with the help of the sensor and places it in pucks for filling.
+
 For more information please visit the link mentioned 
 
 [[18](https://www.youtube.com/watch?v=qwbDX58FVFM)]
-
+ 
 * ### 
 ## Cost 🔢 5
 
