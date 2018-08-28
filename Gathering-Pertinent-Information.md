@@ -121,13 +121,13 @@ Sl No.|Commodity | Online Price Range| Retail Price Range|
 ## References 📖 
 [1].https://www.instructables.com/id/Pick-and-Place-App-Control-Robot/
 
-[2].https://youtu.be/V5EsC3GCl0k
+[2].Alphasierra59 (April 5, 2011) Path Following Robot Competition-Technical track. Retrieved from https://youtu.be/V5EsC3GCl0k 
 
 [3].https://upload.wikimedia.org/wikipedia/commons/b/b6/EOD_keeps_skills_sharp_aboard_USS_America_140723-M-HB658-097.jpg
 
 [4].https://upload.wikimedia.org/wikipedia/commons/8/8a/Automation_of_foundry_with_robot.jpg
 
-[5].https://youtu.be/8_lfxPI5ObM
+[5].WIRED (July 16,2016) How the Tesla Model S is Made | Tesla Motors Part 1 (WIRED). Retrieved from https://youtu.be/8_lfxPI5ObM
 
 [6].https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Geely_assembly_line_in_Beilun%2C_Ningbo.JPG/1200px-Geely_assembly_line_in_Beilun%2C_Ningbo.JPG
 
@@ -135,17 +135,17 @@ Sl No.|Commodity | Online Price Range| Retail Price Range|
 
 [8].https://sc02.alicdn.com/kf/HTB1YhPkHFXXXXcaXVXXq6xXFXXXo/KD-R-Guagndong-KENDY-delta-robot-arm.jpg_350x350.jpg
 
-[9].https://youtu.be/-qeRjqGRA1Y
+[9].FANUC America Corporation (June 5, 2015) Robotic Pick and Place Case Packing System-Delkor MSP-200 Case Packer. Retrieved from https://youtu.be/-qeRjqGRA1Y
 
 [10].https://www.instructables.com/id/Pick-and-Place-App-Control-Robot/
 
-[11].https://youtu.be/5DF0G3qc4DY
+[11].Etech info (March 31, 2017) How to Make Robotic Arm at Home, Pick and Place Type. Retrieved from https://youtu.be/5DF0G3qc4DY
 
-[12].https://youtu.be/0q97wHghIIA
+[12].Robozz Lab (June 11, 2015) How does a Pick and Place Robot Works:Robozz Lab. Retrieved from  https://youtu.be/0q97wHghIIA
 
-[13].https://youtu.be/8Fh4z7WfzBw
+[13].svsembedded (January 16, 2016) Android Mobile Phone Controlled Bluetooth Pick and Place Robot. Retrieved from https://youtu.be/8Fh4z7WfzBw
 
-[14].https://youtu.be/kLvlf9kiry4
+[14].Mr.H2 (May 19, 2017) Make RC Robotic Arm from Cardboard and DC Motor-Simple JCB Hydraulic(mini Excavator). Retrieved from https://youtu.be/kLvlf9kiry4
 
 
 
