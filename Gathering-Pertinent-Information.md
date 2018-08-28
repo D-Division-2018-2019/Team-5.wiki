@@ -188,7 +188,7 @@ Sl No.|Commodity | Online Price Range| Retail Price Range|
 
 [14].Mr.H2 (May 19, 2017) Make RC Robotic Arm from Cardboard and DC Motor-Simple JCB Hydraulic(mini Excavator). Retrieved from https://youtu.be/kLvlf9kiry4
 
-[15].(https://i0.wp.com/www.jameco.com/Jameco/workshop/circuitnotes/CN-arduino-uno-fig1-enlarge.jpg?resize=594%2C500&ssl=1)
+[15].https://i0.wp.com/www.jameco.com/Jameco/workshop/circuitnotes/CN-arduino-uno-fig1-enlarge.jpg?resize=594%2C500&ssl=1
 
 
    
