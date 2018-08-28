@@ -1,5 +1,5 @@
 # **_Problem Definition:_**
-***
+*** 💭 
 
 * Need Statement : Pick and Place robot.
 
@@ -30,7 +30,7 @@ Sl No.| Questions such as | This question helps the designer to |
 3. Portability
 4. Speed
 
-## Pair-wise Comparison Chart
+## Pair-wise Comparison Chart [PCC] 💹 
 
 Objectives|Battery Capacity|Package Safety | Portability | Speed |Score|
 ----------|----------------|---------------|-------------|-------|-----|
@@ -51,7 +51,7 @@ The machine must be automatic equipped with a Colour sensor /Night vision, the d
 
 Machine should pick up one parcel at a time as well as the machine should automatically sort different types of balls
 
-## Problem Definition 🥇 
+## Problem Definition 📃 
 
 The machine must assure safety of the package and it should offer good battery life with a short operation time,as well as the machine must be equipped with a colour sensor/Night vision , the distance between pickup can and placing address will be around 20cm ant the project cost should not exceed above 4000Rs.,please note that the machine should pick up one parcel at a time as well as the machine should sort different types of balls automatically.
 
