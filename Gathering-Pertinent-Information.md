@@ -24,20 +24,19 @@ Controlled by various means through [Bluetooth](https://www.instructables.com/id
 Pick and Place robots are used in foundries for placing superheated metal.
 
 * ### Automobile 
-![USED IN CAR MANUFACTURING PROCESS]
-[[3](https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Geely_assembly_line_in_Beilun%2C_Ningbo.JPG/1200px-Geely_assembly_line_in_Beilun%2C_Ningbo.JPG)]
-Fig-3 Pick and place robot used in picking car chassis 
-For more information visit the link mentioned https://youtu.be/8_lfxPI5ObM
+![USED IN CAR MANUFACTURING PROCESS](https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Geely_assembly_line_in_Beilun%2C_Ningbo.JPG/1200px-Geely_assembly_line_in_Beilun%2C_Ningbo.JPG)
 
-[5](https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Geely_assembly_line_in_Beilun%2C_Ningbo.JPG/1200px-Geely_assembly_line_in_Beilun%2C_Ningbo.JPG)
-
+Fig-3 Pick and place robot used in picking car chassis [[3](https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Geely_assembly_line_in_Beilun%2C_Ningbo.JPG/1200px-Geely_assembly_line_in_Beilun%2C_Ningbo.JPG)]
 
 Helps in making the automobile manufacturing process more easier.
+
+For more information visit the link mentioned https://youtu.be/8_lfxPI5ObM
+
 * ### Cargo
 
 ![CARGO](https://theloadstar.co.uk/wp-content/uploads//avianca-Equinos-baja-680x0-c-default.jpg)
 
-[7](https://theloadstar.co.uk/wp-content/uploads//avianca-Equinos-baja-680x0-c-default.jpg)
+Fig-4 Pick and Place operations for cargo shipping[[4](https://theloadstar.co.uk/wp-content/uploads//avianca-Equinos-baja-680x0-c-default.jpg)]
 
 * ### [Packaging](https://youtu.be/-qeRjqGRA1Y)
 
