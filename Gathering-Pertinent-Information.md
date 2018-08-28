@@ -96,6 +96,7 @@ This machine made completely on hydraulic process using shafts, gears, high torq
    7|Gripper|Holds the package properly||
    8|Bearings|Rotates the arm smoothly |https://en.wikipedia.org/wiki/Bearing_%28mechanical%29 |
    9|Sensors|Detects the parcel to be placed||
+  10|Wires||
 
 ![Arduino Uno Circuit Diagram](https://i0.wp.com/www.jameco.com/Jameco/workshop/circuitnotes/CN-arduino-uno-fig1-enlarge.jpg?resize=594%2C500&ssl=1)
 
@@ -162,8 +163,9 @@ Sl No.|Commodity | Online Price Range| Retail Price Range|
 7|Gripper|---|200-500|
 8|Bearings|299-950|350-1200|
 9|Sensor|-----|400-800|
-10|Misc|1000|1000|
-11|Total|3300-4774|4489-7449|
+10|Wires|50|50|
+11|Misc|1000|1000|
+12|Total|3350-4814|4539-7499|
 
 
 ## References 📖 
