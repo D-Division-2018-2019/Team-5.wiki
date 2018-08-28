@@ -8,31 +8,25 @@ Controlled by various means through [Bluetooth](https://www.instructables.com/id
   ,Remote Controls as well as some of them are [Path Driven](https://youtu.be/V5EsC3GCl0k) [2].
 
 
-## Advantages 👍 
- 1.  It increases productivity and flexibility of the industries.
- 2.  It requires super human ability to repeat the same work again and again for many hours with exactly the same precision but the use of this robot makes all that stuff easier.
- 3.  Because of their small size and lightweight robot design, these robots can be easily deployed in applications in tight space conditions.
- 4.  They have easy programming and a fast average setup time.
- 5.  They occupy less volume but rearrange large goods, also they wouldn't be cost effective.
- 6.  Moving the pick and place robots to different places is fast and easy, giving you the ability to use a same robot for different tasks.
- 7.  The robot is able to re-use programs for recurrent tasks.
- 8.  It increases your prestige, as you set yourself at the cutting edge of your industry and wow your customers when they come to see you. As a marketing tool robots are fantastic, boost your brand image.
- 9.  Typically people have to have breaks, get distracted and after time attention and pace slows. With a robot it can work 24/7, and keeps running at 100%. typically if you replace one person on a key process in a production line with a robot the output increases by 40% in the same working hours just because a robot has more stamina and never stops. Robots also don't take holidays or have unexpected days off sick.
-
 ### Pick and place robot in USS America 🎖 
 ![PICK AND PLACE ROBOT](https://upload.wikimedia.org/wikipedia/commons/b/b6/EOD_keeps_skills_sharp_aboard_USS_America_140723-M-HB658-097.jpg)
-[3](https://upload.wikimedia.org/wikipedia/commons/b/b6/EOD_keeps_skills_sharp_aboard_USS_America_140723-M-HB658-097.jpg)
+                                          Fig-1 Pick and place robot in USS 
+[[1](https://upload.wikimedia.org/wikipedia/commons/b/b6/EOD_keeps_skills_sharp_aboard_USS_America_140723-M-HB658-097.jpg)]
 
 ## Pick and place robots are widely used in sectors mentioned below:-
 * ### Foundry  
 
 ![Foundry](https://upload.wikimedia.org/wikipedia/commons/8/8a/Automation_of_foundry_with_robot.jpg)
-[4](https://upload.wikimedia.org/wikipedia/commons/8/8a/Automation_of_foundry_with_robot.jpg)
+                                       
+ Fig-2 Pick and place robot in a foundry
+[[2](https://upload.wikimedia.org/wikipedia/commons/8/8a/Automation_of_foundry_with_robot.jpg)]
 
 Pick and Place robots are used in foundries for placing superheated metal.
 
-* ### [Automobile](https://youtu.be/8_lfxPI5ObM)
-![USED IN CAR MANUFACTURING PROCESS](https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Geely_assembly_line_in_Beilun%2C_Ningbo.JPG/1200px-Geely_assembly_line_in_Beilun%2C_Ningbo.JPG)
+* ### Automobile 
+![USED IN CAR MANUFACTURING PROCESS](https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Geely_assembly_line_in_Beilun%2C_Ningbo.JPG/1200px-Geely_assembly_line_in_Beilun%2C_Ningbo.JPG)[5]
+For more information visit the link mentioned https://youtu.be/8_lfxPI5ObM
+
 [5](https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Geely_assembly_line_in_Beilun%2C_Ningbo.JPG/1200px-Geely_assembly_line_in_Beilun%2C_Ningbo.JPG)
 
 
