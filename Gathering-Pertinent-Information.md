@@ -34,50 +34,50 @@ Pick and Place robots are used in foundries for placing superheated metal.
 Fig-3 Pick and place robot used in picking car chassis [[5](https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Geely_assembly_line_in_Beilun%2C_Ningbo.JPG/1200px-Geely_assembly_line_in_Beilun%2C_Ningbo.JPG)]
 
 Helps in making the automobile manufacturing process more easier.
-
-For more information visit the link mentioned https://youtu.be/8_lfxPI5ObM
+]
+For more information visit the link mentioned [[6](https://youtu.be/8_lfxPI5ObM)]
 
 * ### Cargo
 
 ![CARGO](https://theloadstar.co.uk/wp-content/uploads//avianca-Equinos-baja-680x0-c-default.jpg)
 
-Fig-4 Pick and Place operations for cargo shipping[[6](https://theloadstar.co.uk/wp-content/uploads//avianca-Equinos-baja-680x0-c-default.jpg)]
+Fig-4 Pick and Place operations for cargo shipping[[7](https://theloadstar.co.uk/wp-content/uploads//avianca-Equinos-baja-680x0-c-default.jpg)]
 
 * ### Packaging
 
 ![FOOD PACKAGING](https://sc02.alicdn.com/kf/HTB1YhPkHFXXXXcaXVXXq6xXFXXXo/KD-R-Guagndong-KENDY-delta-robot-arm.jpg_350x350.jpg)
 
-Fig-5 Pick and Place robot operated in packing facility [[7](https://sc02.alicdn.com/kf/HTB1YhPkHFXXXXcaXVXXq6xXFXXXo/KD-R-Guagndong-KENDY-delta-robot-arm.jpg_350x350.jpg)]
+Fig-5 Pick and Place robot operated in packing facility [[8](https://sc02.alicdn.com/kf/HTB1YhPkHFXXXXcaXVXXq6xXFXXXo/KD-R-Guagndong-KENDY-delta-robot-arm.jpg_350x350.jpg)]
 
-For More information please visit the link mentioned (https://youtu.be/-qeRjqGRA1Y)
+For More information please visit the link mentioned [[9](https://youtu.be/-qeRjqGRA1Y)]
 
 Pick and place robots are used in packaging of various products like cosmetics, food products etc.
 
 * ## DIY Projects available: 👍 
 
-👍  Pick And Place Robot [Click here](https://www.instructables.com/id/Pick-and-Place-App-Control-Robot/)
+👍  Pick And Place Robot [[10](https://www.instructables.com/id/Pick-and-Place-App-Control-Robot/)]
 
 This machine helps in picking and placing of things using grippers from once place to another place easily.
 This machine is arduino controlled by an app through a mobile through bluetooth 5.0. This robot consists of
 2 wheels and a gripped arm. It is already being used in industries in large scale which makes work much more easier.
 
-👍  How to make Pick and Place Robot at Home [Click here](https://youtu.be/5DF0G3qc4DY)
+👍  How to make Pick and Place Robot at Home [[11](https://youtu.be/5DF0G3qc4DY)]
 
 This machine made completely on hydraulic process using shafts, gears, high torque DC motor, gripper for lifting the objects which are easily fixed and the process is carried out and making it a successful pick and place robot which can carry different objects with different sizes easily from one place to another easily.
 
-👍  How does a pick and place robot works:Rozz Lab [Click Here ](https://youtu.be/0q97wHghIIA)
+👍  How does a pick and place robot works:Rozz Lab [[12](https://youtu.be/0q97wHghIIA)]
 
  This machine certainly had the most strong and reliable chassis we have gone through till now,
  the structure had numerous spur gears connecting the motor and the robotic arm ,however the arm the arm didn't proved
  to be safe of delicate and small parcels, what we learned from this video is for any machine a basic structural unit
  makes it more durable as well as reliable.
 
-👍 Android Mobile Phone Controlled Bluetooth Pick and Place Robot [Click Here](https://youtu.be/8Fh4z7WfzBw)
+👍 Android Mobile Phone Controlled Bluetooth Pick and Place Robot [[13](https://youtu.be/8Fh4z7WfzBw)]
 
  This robot was controlled by Bluetooth 2.0,with a microprocessor chip , spur gears connecting motor and its arm made it 
  work pretty efficiently, the maker was controlling this robot by Bluetooth Control v2.0 android application through      which all the actions to be performed by a pick and place robot were accomplished efficiently.
 
-👍 Make RC Robotic arm form cardboard and DC motor - Simple JCB Hydraulic [Click Here](https://youtu.be/kLvlf9kiry4)
+👍 Make RC Robotic arm form cardboard and DC motor - Simple JCB Hydraulic [[14](https://youtu.be/kLvlf9kiry4)]
 
  In this video we learn that we can make any possible thing from materials available around us,
  the Youtuber used cardboards, pens and glue for basic structure and hydraulics of the machine.
@@ -119,40 +119,34 @@ Sl No.|Commodity | Online Price Range| Retail Price Range|
 
 
 ## References 📖 
-1.https://www.instructables.com/id/Pick-and-Place-App-Control-Robot/
+[1].https://www.instructables.com/id/Pick-and-Place-App-Control-Robot/
 
-2.https://youtu.be/V5EsC3GCl0k
+[2].https://youtu.be/V5EsC3GCl0k
 
-3.https://upload.wikimedia.org/wikipedia/commons/b/b6/EOD_keeps_skills_sharp_aboard_USS_America_140723-M-HB658-097.jpg
+[3].https://upload.wikimedia.org/wikipedia/commons/b/b6/EOD_keeps_skills_sharp_aboard_USS_America_140723-M-HB658-097.jpg
 
-4.https://upload.wikimedia.org/wikipedia/commons/8/8a/Automation_of_foundry_with_robot.jpg
+[4].https://upload.wikimedia.org/wikipedia/commons/8/8a/Automation_of_foundry_with_robot.jpg
 
-5.https://youtu.be/8_lfxPI5ObM
+[5].https://youtu.be/8_lfxPI5ObM
 
-6.https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Geely_assembly_line_in_Beilun%2C_Ningbo.JPG/1200px-Geely_assembly_line_in_Beilun%2C_Ningbo.JPG
+[6].https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Geely_assembly_line_in_Beilun%2C_Ningbo.JPG/1200px-Geely_assembly_line_in_Beilun%2C_Ningbo.JPG
 
-7.https://theloadstar.co.uk/wp-content/uploads//avianca-Equinos-baja-680x0-c-default.jpg
+[7].https://theloadstar.co.uk/wp-content/uploads//avianca-Equinos-baja-680x0-c-default.jpg
 
-8.https://sc02.alicdn.com/kf/HTB1YhPkHFXXXXcaXVXXq6xXFXXXo/KD-R-Guagndong-KENDY-delta-robot-arm.jpg_350x350.jpg
+[8].https://sc02.alicdn.com/kf/HTB1YhPkHFXXXXcaXVXXq6xXFXXXo/KD-R-Guagndong-KENDY-delta-robot-arm.jpg_350x350.jpg
 
-9.https://youtu.be/-qeRjqGRA1Y
+[9].https://youtu.be/-qeRjqGRA1Y
 
-10.https://www.instructables.com/id/Pick-and-Place-App-Control-Robot/
+[10].https://www.instructables.com/id/Pick-and-Place-App-Control-Robot/
 
-11.https://youtu.be/5DF0G3qc4DY
+[11].https://youtu.be/5DF0G3qc4DY
 
-12.https://youtu.be/0q97wHghIIA
+[12].https://youtu.be/0q97wHghIIA
 
-13.https://youtu.be/8Fh4z7WfzBw
+[13].https://youtu.be/8Fh4z7WfzBw
 
-14.https://youtu.be/kLvlf9kiry4
+[14].https://youtu.be/kLvlf9kiry4
 
-15.https://store.arduino.cc/usa/arduino-uno-rev3/ 
 
-16.https://searchnetworking.techtarget.com/definition/master-slave
-
-17.https://khkgears.net/new/spur_gears.html
-
-18.https://en.wikipedia.org/wiki/Bearing_%28mechanical%29
 
    
