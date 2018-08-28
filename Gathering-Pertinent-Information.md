@@ -4,7 +4,7 @@ Different types of pick and place robots are available in marked based on factor
 * Size Detection
 * Colour Detection 
 
-Controlled by various means through Bluetooth[1](https://www.instructables.com/id/Pick-and-Place-App-Control-Robot/),Remote Controls as well as some of them are Path Driven[2](https://youtu.be/V5EsC3GCl0k) .
+Controlled by various means through [Bluetooth](https://www.instructables.com/id/Pick-and-Place-App-Control-Robot/)1,Remote Controls as well as some of them are [Path Driven](https://youtu.be/V5EsC3GCl0k) 2.
 
 
 ## Advantages:
@@ -28,7 +28,7 @@ Controlled by various means through Bluetooth[1](https://www.instructables.com/i
 
 Pick and Place robots are used in foundries for placing superheated metal.
 
-* ### [Automobile][5][6](https://youtu.be/8_lfxPI5ObM)
+* ### Automobile[5](https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Geely_assembly_line_in_Beilun%2C_Ningbo.JPG/1200px-Geely_assembly_line_in_Beilun%2C_Ningbo.JPG)[6](https://youtu.be/8_lfxPI5ObM)
 ![USED IN CAR MANUFACTURING PROCESS](https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Geely_assembly_line_in_Beilun%2C_Ningbo.JPG/1200px-Geely_assembly_line_in_Beilun%2C_Ningbo.JPG)
 
 Helps in making the automobile manufacturing process more easier.
@@ -36,7 +36,7 @@ Helps in making the automobile manufacturing process more easier.
 * ### Cargo[7]
 ![CARGO](https://theloadstar.co.uk/wp-content/uploads//avianca-Equinos-baja-680x0-c-default.jpg)
 
-* ### [Packaging][8][9](https://youtu.be/-qeRjqGRA1Y)
+* ### Packaging[8](https://sc02.alicdn.com/kf/HTB1YhPkHFXXXXcaXVXXq6xXFXXXo/KD-R-Guagndong-KENDY-delta-robot-arm.jpg_350x350.jpg)[9](https://youtu.be/-qeRjqGRA1Y)
 
 ![FOOD PACKAGING](https://sc02.alicdn.com/kf/HTB1YhPkHFXXXXcaXVXXq6xXFXXXo/KD-R-Guagndong-KENDY-delta-robot-arm.jpg_350x350.jpg)
 
@@ -44,29 +44,29 @@ Pick and place robots are used in packaging of various products like cosmetics, 
 
 * ## DIY Projects available:
 
-* Pick And Place Robot[10](https://www.instructables.com/id/Pick-and-Place-App-Control-Robot/)
+* Pick And Place Robot[Click here](https://www.instructables.com/id/Pick-and-Place-App-Control-Robot/)
 
 This machine helps in picking and placing of things using grippers from once place to another place easily.
 This machine is arduino controlled by an app through a mobile through bluetooth 5.0. This robot consists of
 2 wheels and a gripped arm. It is already being used in industries in large scale which makes work much more easier.
 
-* How to make Pick and Place Robot at Home[11](https://youtu.be/5DF0G3qc4DY)
+* How to make Pick and Place Robot at Home[Click here](https://youtu.be/5DF0G3qc4DY)
 
 This machine made completely on hydraulic process using shafts, gears, high torque DC motor, gripper for lifting the objects which are easily fixed and the process is carried out and making it a successful pick and place robot which can carry different objects with different sizes easily from one place to another easily.
 
-* How does a pick and place robot works:Rozz Lab[12](https://youtu.be/0q97wHghIIA)
+* How does a pick and place robot works:Rozz Lab[Click Here ](https://youtu.be/0q97wHghIIA)
 
  This machine certainly had the most strong and reliable chassis we have gone through till now,
  the structure had numerous spur gears connecting the motor and the robotic arm ,however the arm the arm didn't proved
  to be safe of delicate and small parcels, what we learned from this video is for any machine a basic structural unit
  makes it more durable as well as reliable.
 
-* Android Mobile Phone Controlled Bluetooth Pick and Place Robot[13](https://youtu.be/8Fh4z7WfzBw)
+* Android Mobile Phone Controlled Bluetooth Pick and Place Robot[Click Here](https://youtu.be/8Fh4z7WfzBw)
 
  This robot was controlled by Bluetooth 2.0,with a microprocessor chip , spur gears connecting motor and its arm made it 
  work pretty efficiently, the maker was controlling this robot by Bluetooth Control v2.0 android application through      which all the actions to be performed by a pick and place robot were accomplished efficiently.
 
-* Make RC Robotic arm form cardboard and DC motor - Simple JCB Hydraulic[14](https://youtu.be/kLvlf9kiry4)
+* Make RC Robotic arm form cardboard and DC motor - Simple JCB Hydraulic[Click Here](https://youtu.be/kLvlf9kiry4)
 
  In this video we learn that we can make any possible thing from materials available around us,
  the Youtuber used cardboards, pens and glue for basic structure and hydraulics of the machine.
