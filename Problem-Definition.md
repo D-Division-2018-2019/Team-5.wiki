@@ -27,7 +27,7 @@ SL no.| Observation and from Lit.Survey|Requirements|
 1|Material used for the part which picks up the container|Some soft cushioning of sponge like material|
 2|Material used for the robo to move and place the goods|Wheels or belts can be used|
 3|The kinds of sensors that have to be used|Colour sensors or Shape sensors|
-4|Methods to control the robo|By bluethoot or by AUX cabel|
+4|Methods to control the robo|By Bluetooth or by AUX cable|
 
 
 ### Identify Client's Objectives
