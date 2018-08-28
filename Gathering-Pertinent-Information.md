@@ -198,4 +198,9 @@ Sl No.|Commodity | Online Price Range| Retail Price Range|
 [15].https://i0.wp.com/www.jameco.com/Jameco/workshop/circuitnotes/CN-arduino-uno-fig1-enlarge.jpg?resize=594%2C500&ssl=1
  
 [16].http://www.directindustry.com/prod/fanuc-europe-corporation/product-32007-1595005.html
-   
+
+[17].http://www.directindustry.com/prod/kuka-roboter-gmbh/product-17587-1272377.html
+
+[18].Omron Automation-Americas (July 10 ,2015)Omron Delta Robot Pick and Place System Solution, Retrieved from https://www.youtube.com/watch?v=ocqYae93YuE
+
+[19]
