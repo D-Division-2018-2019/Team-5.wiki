@@ -2,7 +2,7 @@
 
 * Need Statement : Pick and Place robot.
 
-* Designers: Satwik P Siddanagoudar (401), Hassan M Shaikh (402), Ajinkya A Shinde (406), Swaraj S Ukamanal (428).
+* Designers: Satwik P Siddanagoudar (401), Shaikh Hassan M (402), Ajinkya A Shinde (406), Swaraj S Ukamanal (428).
 
 * Clients: Prof.Sanjeev Kavale
 
@@ -54,15 +54,16 @@ The machine must assure safety of the package and it should offer good battery l
 * The pick and place distance of the object is minimum 20cm.
 * The project cost must not exceed Rs4000/-
 
-### Definition on constraints
+### Problem Definition Version1.2
 
 The machine must be automatic equipped with a Colour sensor /Night vision, the distance between pickup can and placing address will be around 20cm and the project cost should not exceed above 4000Rs.
 
-### Definition on Functions
+### Establish Functions
 
-Machine should pick up one parcel at a time as well as the machine should automatically sort different types of balls
+1. Machine will pick up one parcel at a time. 
+2. The machine will automatically sort different types of balls.
 
-## Problem Definition 📃 
+## Problem Definition version1.3 📃 
 
 The machine must assure safety of the package and it should offer good battery life with a short operation time,as well as the machine must be equipped with a colour sensor/Night vision , the distance between pickup can and placing address will be around 20cm ant the project cost should not exceed above 4000Rs.,please note that the machine should pick up one parcel at a time as well as the machine should sort different types of balls automatically.
 
