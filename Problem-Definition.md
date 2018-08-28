@@ -8,6 +8,8 @@
 
 * Users: Warehouse Workers
 
+## Questions:
+
 Sl No.| Questions such as | This question helps the designer to |
 ------|-------------------|-------------------------------------| 
 1|Should the robot pickup multiple parcels of same object simultaneously| |
@@ -21,6 +23,8 @@ Sl No.| Questions such as | This question helps the designer to |
 9|What will be the distance between the pick-up and placing point?||
 10|Should the robot be path driven or remote controlled?|Establish Functions|
 11|Should the placing address be entered manually or automatically?||
+
+## Observations and study from Literature Survey 🔍 
 
 SL no.| Observation and from Lit.Survey|Requirements|
 ------|--------------------------------|------------|
@@ -45,7 +49,7 @@ Package Safety|1|****|1|1|3|
 Portability|0|0|****|0|0|
 Speed|0|0|1|****|1|
 
-### Problem Definition Version 1.1
+### Problem Definition Version 1.1 📃 
 
 The machine must assure safety of the package and it should offer good battery life with a short operation time.
 
@@ -54,9 +58,9 @@ The machine must assure safety of the package and it should offer good battery l
 * The pick and place distance of the object is minimum 20cm.
 * The project cost must not exceed Rs4000/-
 
-### Problem Definition Version1.2
-
-The machine must be automatic equipped with a Colour sensor /Night vision, the distance between pickup can and placing address will be around 20cm and the project cost should not exceed above 4000Rs.
+### Problem Definition Version1.2 📃 
+The machine must assure safety of the package and it should offer good battery life with a short operation time and 
+the machine must be automatic equipped with a Colour sensor /Night vision, the distance between pickup can and placing address will be around 20cm and the project cost should not exceed above 4000Rs.
 
 ### Establish Functions
 
