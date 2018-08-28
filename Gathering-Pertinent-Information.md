@@ -108,8 +108,6 @@ Fig-6 Arduino Uno Circuit Diagram [[15](https://i0.wp.com/www.jameco.com/Jameco/
 
  ## Solutions available
 
-* ### Direct Solutions:
-
 * ### Articulated Robot 🤖 : 
 
 This is the robot which is highly being used in top most industries. This robot is specially designed for high speed picking and placing the objects. It has a payload of 4 kg which is easy to integrate in confined spaces . This robot is multi-functional as it can even assemble the objects. It can pick an object as far as of 550 mm. This robot has made work more easy in most of the industries.
