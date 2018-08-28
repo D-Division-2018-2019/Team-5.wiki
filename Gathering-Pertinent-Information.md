@@ -140,8 +140,15 @@ For more information please visit the link mentioned
 For more information please visit the link mentioned 
 
 [[19](https://www.youtube.com/watch?v=qwbDX58FVFM)]
- 
-* ### 
+
+* ###  Gerhard Schubert robot 🤖
+
+This robot is controlled by vacuum which  helps in picking up the biscuits from the tray and place it in the packaging bag with the help of the sensors. This is highly used in food manufacturing companies .
+
+For more information please visit the link mentioned
+
+[[20](https://www.youtube.com/watch?v=4ShaZYyImwU)]
+
 ## Cost 🔢 5
 
 Sl No.|Commodity | Online Price Range| Retail Price Range| 
