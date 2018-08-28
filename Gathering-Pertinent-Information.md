@@ -190,5 +190,5 @@ Sl No.|Commodity | Online Price Range| Retail Price Range|
 
 [15].https://i0.wp.com/www.jameco.com/Jameco/workshop/circuitnotes/CN-arduino-uno-fig1-enlarge.jpg?resize=594%2C500&ssl=1
  
-[16].
+[16].http://www.directindustry.com/prod/fanuc-europe-corporation/product-32007-1595005.html
    
