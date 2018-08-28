@@ -45,9 +45,14 @@ Package Safety|1|****|1|1|3|
 Portability|0|0|****|0|0|
 Speed|0|0|1|****|1|
 
-### Definition on Objectives
+### Problem Definition Version 1.1
 
 The machine must assure safety of the package and it should offer good battery life with a short operation time.
+
+### Identify Constrains
+* It must detect the objects with different colours or shape or size.
+* The pick and place distance of the object is minimum 20cm.
+* The project cost must not exceed Rs4000/-
 
 ### Definition on constraints
 
