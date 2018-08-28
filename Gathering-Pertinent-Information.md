@@ -119,7 +119,7 @@ Sl No.|Commodity | Online Price Range| Retail Price Range|
 
 
 ## References 📖 
-[1].https://www.instructables.com/id/Pick-and-Place-App-Control-Robot/
+[1].By Sukanta bera PICK AND PLACE APP CONTROL ROBOT. Retrieved from https://www.instructables.com/id/Pick-and-Place-App-Control-Robot/
 
 [2].Alphasierra59 (April 5, 2011) Path Following Robot Competition-Technical track. Retrieved from https://youtu.be/V5EsC3GCl0k 
 
@@ -137,7 +137,7 @@ Sl No.|Commodity | Online Price Range| Retail Price Range|
 
 [9].FANUC America Corporation (June 5, 2015) Robotic Pick and Place Case Packing System-Delkor MSP-200 Case Packer. Retrieved from https://youtu.be/-qeRjqGRA1Y
 
-[10].By Sukanta bera PICK AND PLACE APP CONTROL ROBOT. rETRIEVED FROM https://www.instructables.com/id/Pick-and-Place-App-Control-Robot/
+[10].By Sukanta bera PICK AND PLACE APP CONTROL ROBOT. Retrieved from https://www.instructables.com/id/Pick-and-Place-App-Control-Robot/
 
 [11].Etech info (March 31, 2017) How to Make Robotic Arm at Home, Pick and Place Type. Retrieved from https://youtu.be/5DF0G3qc4DY
 
