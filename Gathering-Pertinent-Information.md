@@ -109,7 +109,7 @@ Fig-6 Arduino Uno Circuit Diagram [[15](https://i0.wp.com/www.jameco.com/Jameco/
 
 * ### Direct Solutions:
 
-### Articulated Robot 🤖 : 
+* ### Articulated Robot 🤖 : 
 
 This is the robot which is highly being used in top most industries. This robot is specially designed for high speed picking and placing the objects. It has a payload of 4 kg which is easy to integrate in confined spaces . This robot is multi-functional as it can even assemble the objects. It can pick an object as far as of 550 mm. This robot has made work more easy in most of the industries.
 
@@ -117,7 +117,7 @@ For More Information please visit the link mentioned
 
 [[16](http://www.directindustry.com/prod/fanuc-europe-corporation/product-32007-1595005.html)]
 
-### 6 Axis Handling Robot 🤖 : 
+* ### 6 Axis Handling Robot 🤖 : 
 
 This is a articulated robot which is known as the best in the shelf-mounted robotic performance class. This robot is highly used in industries. It is known for its accuracy and stiffness. This robot has a payload of different weights such as 120 kg , 150 kg , 210 kg, etc. It does various types of functions such as  handling, palatalizing, pick-and-place, packaging, loading, cutting, for welding, finishing, inspection, for assembly  etc.
 
@@ -125,7 +125,7 @@ For more information please visit the link mentioned
 
 [[17](http://www.directindustry.com/prod/kuka-roboter-gmbh/product-17587-1272377.html)] 
 
-### Omron Delta Robot 🤖 : 
+* ### Omron Delta Robot 🤖 : 
 
 This robot is used for picking and small product by sensing it which can complete up to 200 cycles per minute. It is one of the fastest integrated pick and place robot in its configurations. It can also be synchronized with several conveyor belts for instant pick and place operations.
 
