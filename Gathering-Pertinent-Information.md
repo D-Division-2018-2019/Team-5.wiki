@@ -1,4 +1,4 @@
- # Pick and Place Robot 🥇 
+*  # Pick and Place Robot 🥇 
  Pick and Place robots have helped to a great extent.Usage varying from picking up a small ball to huge car windshield,it helps to simplify manufacturing as well as sorting of any product.
 Different types of pick and place robots are available in marked based on factors like
 * Size Detection
@@ -24,7 +24,9 @@ Controlled by various means through [Bluetooth](https://www.instructables.com/id
 Pick and Place robots are used in foundries for placing superheated metal.
 
 * ### Automobile 
-![USED IN CAR MANUFACTURING PROCESS](https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Geely_assembly_line_in_Beilun%2C_Ningbo.JPG/1200px-Geely_assembly_line_in_Beilun%2C_Ningbo.JPG)[5]
+![USED IN CAR MANUFACTURING PROCESS]
+[[3](https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Geely_assembly_line_in_Beilun%2C_Ningbo.JPG/1200px-Geely_assembly_line_in_Beilun%2C_Ningbo.JPG)]
+Fig-3 Pick and place robot used in picking car chassis 
 For more information visit the link mentioned https://youtu.be/8_lfxPI5ObM
 
 [5](https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Geely_assembly_line_in_Beilun%2C_Ningbo.JPG/1200px-Geely_assembly_line_in_Beilun%2C_Ningbo.JPG)
