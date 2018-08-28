@@ -1,4 +1,6 @@
 # **_Problem Definition:_**
+***
+
 * Need Statement : Pick and Place robot.
 
 * Designers: Satwik P Siddanagoudar (401), Hassan M Shaikh (402), Ajinkya Atul Shinde (406), Swaraj (428).
@@ -12,14 +14,15 @@ Sl No.| Questions such as | This question helps the designer to |
 1|Should the robot pickup multiple parcels of same object simultaneously| |
 2|What material should be used for pick up container?|Establish client's objectives|
 3|What will be the average weight of the package to be placed?||
-4|What should be the cost of product?||
-5|What should be it's power source?||
-6|Do you expect any sorting system to be performed by the robot?||
-7|In what time do you expect the parcel to be placed ?|Identify Constraints|
-8|What will be the distance between the pick-up and placing point?||
-9|Should the robot be path driven or remote controlled?|Establish Functions|
-10|Should the placing address be entered manually or automatically?||
-11|
+4|What would be the size of parcel?||
+5|What should be the cost of product?||
+6|What should be it's power source?||
+7|Do you expect any sorting system to be performed by the robot?||
+8|In what time do you expect the parcel to be placed ?|Identify Constraints|
+9|What will be the distance between the pick-up and placing point?||
+10|Should the robot be path driven or remote controlled?|Establish Functions|
+11|Should the placing address be entered manually or automatically?||
+
 
 ### Identify Client's Objectives
 1. Battery Capacity
@@ -48,7 +51,7 @@ The machine must be automatic equipped with a Colour sensor /Night vision, the d
 
 Machine should pick up one parcel at a time as well as the machine should automatically sort different types of balls
 
-## Problem Definition
+## Problem Definition 🥇 
 
 The machine must assure safety of the package and it should offer good battery life with a short operation time,as well as the machine must be equipped with a colour sensor/Night vision , the distance between pickup can and placing address will be around 20cm ant the project cost should not exceed above 4000Rs.,please note that the machine should pick up one parcel at a time as well as the machine should sort different types of balls automatically.
 
