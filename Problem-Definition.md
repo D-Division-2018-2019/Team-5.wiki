@@ -1,5 +1,5 @@
 # **_Problem Definition:_**
-*** 💭 
+ 💭 
 
 * Need Statement : Pick and Place robot.
 
