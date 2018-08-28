@@ -97,6 +97,10 @@ This machine made completely on hydraulic process using shafts, gears, high torq
    8|Bearings|Rotates the arm smoothly |https://en.wikipedia.org/wiki/Bearing_%28mechanical%29 |
    9|Sensors|Detects the parcel to be placed||
 
+![Arduino Uno Circuit Diagram](https://i0.wp.com/www.jameco.com/Jameco/workshop/circuitnotes/CN-arduino-uno-fig1-enlarge.jpg?resize=594%2C500&ssl=1)
+
+Fig-6 Arduino Uno Circuit Diagram [[15](https://i0.wp.com/www.jameco.com/Jameco/workshop/circuitnotes/CN-arduino-uno-fig1-enlarge.jpg?resize=594%2C500&ssl=1)]
+
 * ## Market Solutions Available: 👍👎  
 
  Various Solutions are available in market for applications of pick and place robots , with a wide range of applications from food packaging to USS Navy Operations ,Pick and place robots have been proven as a boon to mankind,however there are some flaws in its design like there is no proper arm design or a placing container that can handle delicate or small spherical parcels . Pick and Place robots available in market are costly as well as not usable in small factories or places dealing with delicate articles.Where as a small and cheap design will be usefull for small tasks like placing small balls (eg.TABLE TENNIS BALLS) as well as they can be easily studied by school and college students.
@@ -111,7 +115,7 @@ This is the robot which is highly being used in top most industries. This robot 
 
 For More Information please visit the link mentioned 
 
-[[15](http://www.directindustry.com/prod/fanuc-europe-corporation/product-32007-1595005.html)]
+[[16](http://www.directindustry.com/prod/fanuc-europe-corporation/product-32007-1595005.html)]
 
 ### 6 Axis Handling Robot 🤖 : 
 
@@ -119,7 +123,7 @@ This is a articulated robot which is known as the best in the shelf-mounted robo
 
 For more information please visit the link mentioned 
 
-[[16](http://www.directindustry.com/prod/kuka-roboter-gmbh/product-17587-1272377.html)] 
+[[17](http://www.directindustry.com/prod/kuka-roboter-gmbh/product-17587-1272377.html)] 
 
 ### Omron Delta Robot 🤖 : 
 
@@ -127,7 +131,7 @@ This robot is used for picking and small product by sensing it which can complet
 
 For more information please visit the link mentioned 
 
-[[17](https://www.youtube.com/watch?v=ocqYae93YuE)]
+[[18](https://www.youtube.com/watch?v=ocqYae93YuE)]
 
 * ### Automated bottle pallet unloader 🤖 : 
  
@@ -135,7 +139,7 @@ For more information please visit the link mentioned
 
 For more information please visit the link mentioned 
 
-[[18](https://www.youtube.com/watch?v=qwbDX58FVFM)]
+[[19](https://www.youtube.com/watch?v=qwbDX58FVFM)]
  
 * ### 
 ## Cost 🔢 5
@@ -184,6 +188,7 @@ Sl No.|Commodity | Online Price Range| Retail Price Range|
 
 [14].Mr.H2 (May 19, 2017) Make RC Robotic Arm from Cardboard and DC Motor-Simple JCB Hydraulic(mini Excavator). Retrieved from https://youtu.be/kLvlf9kiry4
 
+[15].(https://i0.wp.com/www.jameco.com/Jameco/workshop/circuitnotes/CN-arduino-uno-fig1-enlarge.jpg?resize=594%2C500&ssl=1)
 
 
    
