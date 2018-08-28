@@ -19,7 +19,7 @@ Controlled by various means through [Bluetooth](https://www.instructables.com/id
  8.  It increases your prestige, as you set yourself at the cutting edge of your industry and wow your customers when they come to see you. As a marketing tool robots are fantastic, boost your brand image.
  9.  Typically people have to have breaks, get distracted and after time attention and pace slows. With a robot it can work 24/7, and keeps running at 100%. typically if you replace one person on a key process in a production line with a robot the output increases by 40% in the same working hours just because a robot has more stamina and never stops. Robots also don't take holidays or have unexpected days off sick.
 
-### Pick and place robot in USS America 💯  
+### Pick and place robot in USS America 🎖 
 ![PICK AND PLACE ROBOT](https://upload.wikimedia.org/wikipedia/commons/b/b6/EOD_keeps_skills_sharp_aboard_USS_America_140723-M-HB658-097.jpg)
 [3](https://upload.wikimedia.org/wikipedia/commons/b/b6/EOD_keeps_skills_sharp_aboard_USS_America_140723-M-HB658-097.jpg)
 
@@ -81,7 +81,7 @@ This machine made completely on hydraulic process using shafts, gears, high torq
  Attaching Dc Motors to the hydraulic's structure,howerver the arm didn't supposed to be that supportive for delicate parcels or spherical parcels. 
 
 
-* ##  List of Components Required
+* ##  List of Components Required 🔨 
    Sl.No|Components or Parts used|Mechanism/working Principle Identified|Links       |
    -----|------------------------|--------------------------------------|------------|
    1|Arduino Uno|It is a microchip|[15]https://store.arduino.cc/usa/arduino-uno-rev3/ |
@@ -113,7 +113,7 @@ Sl No.|Commodity | Online Price Range| Retail Price Range|
 10|Total|3300-4774|4089-6649|
 
 
-## References 👍 
+## References 📖 
 1.(https://www.instructables.com/id/Pick-and-Place-App-Control-Robot/)
 
 2.(https://youtu.be/V5EsC3GCl0k)
