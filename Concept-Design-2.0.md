@@ -15,5 +15,8 @@ Switch Off|Stop|
 ||Complete the process|
 ||Stop|
 
+## **_Morphological Chart_**
+![screenshot 2](https://user-images.githubusercontent.com/42497552/45224648-0fa5bc00-b2d8-11e8-936d-da3ee541e2bf.png)
 
-![20180907_124702](https://user-images.githubusercontent.com/42497552/45210413-28e54300-b2ad-11e8-94f9-3dfed46389a6.jpg)
+
+
