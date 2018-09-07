@@ -1,6 +1,6 @@
 # **_Use Cases_**
 
-User|Machine|
+User Actions|Machine Actions|
 ----|-------|
 Switch On| Receive Signal from controlling devise|
 ||Initiate the application|
