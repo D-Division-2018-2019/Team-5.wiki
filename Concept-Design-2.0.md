@@ -27,9 +27,10 @@ Parcel|Parcel Placed|
 ON/OFF Signal|No. of balls placed|
 
 
+## **_Glass Box_**
+![screenshot 12](https://user-images.githubusercontent.com/42635426/45233101-4fc46900-b2ef-11e8-8c46-32263f85eb9f.png)
+
 ## **_Morphological Chart_**
 ![screenshot 2](https://user-images.githubusercontent.com/42497552/45224648-0fa5bc00-b2d8-11e8-936d-da3ee541e2bf.png)
 
 
-## **_Glass Box_**
-![screenshot 12](https://user-images.githubusercontent.com/42635426/45233101-4fc46900-b2ef-11e8-8c46-32263f85eb9f.png)
