@@ -29,13 +29,12 @@ ON/OFF Signal|No. of balls placed|
 ## **_Black Box_**
 ![screenshot 7](https://user-images.githubusercontent.com/42497552/45237390-26f6a080-b2fc-11e8-97d6-c326031c7876.png)
 
-
-
-## **_Glass Box_**
+## **_Glass Box_** 
 ![screenshot 12](https://user-images.githubusercontent.com/42635426/45233101-4fc46900-b2ef-11e8-8c46-32263f85eb9f.png)
 
 ## **_Morphological Chart_**
 ![screenshot 2](https://user-images.githubusercontent.com/42497552/45237974-cbc5ad80-b2fd-11e8-8c67-25724b3fc226.png)
 
+## **_Concept Diagrams_** 
 
 
