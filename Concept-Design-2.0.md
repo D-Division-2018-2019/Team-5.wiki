@@ -45,7 +45,7 @@ ON/OFF Signal|No. of balls placed|
 
 ## **_Concept Diagrams_** : 💭 
 
-### Design 1:
+### Design 1: 💡 
 
 ![20180908_000811](https://user-images.githubusercontent.com/42497552/45249517-2b907880-b33f-11e8-9401-261291fc9918.jpg)
 * Four bar linkage.
@@ -54,7 +54,7 @@ ON/OFF Signal|No. of balls placed|
 * Bluetooth controlled.
 
 
-### Design 2:
+### Design 2: 💡 
 ![img_20180908_104327](https://user-images.githubusercontent.com/42497276/45250622-ad3ed100-b354-11e8-9988-96af7647e4fe.jpg)
 
 * MARM robotic arm. .
@@ -62,7 +62,7 @@ ON/OFF Signal|No. of balls placed|
 * IR Sensor.
 * Joystick Controlled.
 
-### Design 3:
+### Design 3: 💡 
 ![20180908_000800](https://user-images.githubusercontent.com/42497552/45249440-f6375b00-b33d-11e8-85a1-d4846762fa7e.jpg)
 * Cyclindrical Arm Robot.
 * 2 Jaw Gripper.
@@ -70,7 +70,7 @@ ON/OFF Signal|No. of balls placed|
 * Controlled through USB cable and Tablet.
 
 
-### Design 4:
+### Design 4: 💡 
 ![20180908_000806](https://user-images.githubusercontent.com/42497552/45249462-55956b00-b33e-11e8-8340-4172b15a8eb2.jpg)
 
 * Delta Robotic Arm.
