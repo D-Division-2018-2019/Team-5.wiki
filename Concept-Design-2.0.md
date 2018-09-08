@@ -55,8 +55,9 @@ ON/OFF Signal|No. of balls placed|
 
 
 ### Design 2:
-![20180908_000816](https://user-images.githubusercontent.com/42497552/45249523-55499f80-b33f-11e8-9e3a-69d9f6d78b18.jpg)
-* 3 Bar Linkage.
+![img_20180908_104327](https://user-images.githubusercontent.com/42497276/45250622-ad3ed100-b354-11e8-9988-96af7647e4fe.jpg)
+
+* MARM robotic arm. .
 * Plate Holder.
 * IR Sensor.
 * Joystick Controlled.
