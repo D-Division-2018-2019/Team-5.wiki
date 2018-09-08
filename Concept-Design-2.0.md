@@ -47,6 +47,9 @@ ON/OFF Signal|No. of balls placed|
 ### Design 3
 ![20180908_000811](https://user-images.githubusercontent.com/42497552/45249517-2b907880-b33f-11e8-9401-261291fc9918.jpg)
 
+### Design 4
+![20180908_000816](https://user-images.githubusercontent.com/42497552/45249523-55499f80-b33f-11e8-9e3a-69d9f6d78b18.jpg)
+
 
 
 
