@@ -26,4 +26,37 @@ Portability||||||
 -Score||||||
 Total||||||
 
-The best concept selected is 🥇  :
+
+
+### **_The best concept selected is 🥇  :_**
+
+
+
+Design Idea No.|Objective|Score Given|Justification|
+---------------|---------|-----------|-------------|
+ |1|Package Safety||||
+ ||Battery Capacity||||
+ ||Speed||||
+ ||Portability||||
+ ||||||
+|2|Package Safety||||
+ ||Battery Capacity||||
+ ||Speed||||
+ ||Portability||||
+||||||
+|3|Package Safety||||
+ ||Battery Capacity||||
+ ||Speed||||
+ ||Portability||||
+||||||
+|4|Package Safety||||
+ ||Battery Capacity||||
+ ||Speed||||
+ ||Portability||||
+||||||
+|5|Package Safety||||
+ ||Battery Capacity||||
+ ||Speed||||
+ ||Portability||||
+
+
