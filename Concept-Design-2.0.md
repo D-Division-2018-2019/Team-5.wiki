@@ -39,16 +39,33 @@ ON/OFF Signal|No. of balls placed|
 
 ### Design 1
 ![20180908_000800](https://user-images.githubusercontent.com/42497552/45249440-f6375b00-b33d-11e8-85a1-d4846762fa7e.jpg)
+* Four bar linkage.
+* 3 Jaw gripper.
+* Colour sensor.
+* Bluetooth controlled.
 
 
 ### Design 2
 ![20180908_000806](https://user-images.githubusercontent.com/42497552/45249462-55956b00-b33e-11e8-8340-4172b15a8eb2.jpg)
+* 3 Bar Linkage.
+* Plate Holder.
+* IR Sensor.
+* Joystick Controlled.
 
 ### Design 3
 ![20180908_000811](https://user-images.githubusercontent.com/42497552/45249517-2b907880-b33f-11e8-9401-261291fc9918.jpg)
+* Cyclindrical Arm Robot.
+* 2 Jaw Gripper.
+* Night Vision.
+* Controlled through AUX cable and Tablet.
+
 
 ### Design 4
 ![20180908_000816](https://user-images.githubusercontent.com/42497552/45249523-55499f80-b33f-11e8-9e3a-69d9f6d78b18.jpg)
+* Delta Robotic Arm.
+* Needle Gripper.
+* Colour sensor.
+* Wifi Controlled.
 
 
 
