@@ -12,3 +12,13 @@ Sl No.|Objectives|Weightage|
 2|Battery Capacity|7|
 3|Speed|5|
 4|Portability|3|
+
+
+# **_PUGH CHART_** : 📈 
+
+Objectives|Design 1|Design 2|Design 3|Design 4|Design 5|
+----------|--------|--------|--------|--------|--------|
+Package Safety||||||
+Battery Capacity||||||
+Speed||||||
+Portability||||||
