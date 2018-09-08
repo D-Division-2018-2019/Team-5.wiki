@@ -39,8 +39,7 @@ ON/OFF Signal|No. of balls placed|
 
 
 ## **_Morphological Chart_**: 📈 
-
-![screenshot 6](https://user-images.githubusercontent.com/42497552/45249932-8b3e5200-b346-11e8-9b93-d923ab9f3301.png)
+![screenshot 7](https://user-images.githubusercontent.com/42497552/45250594-f80c1900-b353-11e8-80af-9e49e5aa2821.png)
 
 
 ## **_Concept Diagrams_** : 💭 
