@@ -14,6 +14,8 @@ Switch On| Receive signal from controlling device|
 ||Look for new parcel|
 ||Identify Type|
 ||Initiate|
+User Actions|Machine Actions|
+------------|---------------|
 Switch Off|Stop|
 ||Ask to Complete on going task (if any)[y/n]|
 ||Complete the process|
