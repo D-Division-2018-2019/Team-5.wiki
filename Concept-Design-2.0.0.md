@@ -22,3 +22,8 @@ Package Safety||||||
 Battery Capacity||||||
 Speed||||||
 Portability||||||
++ Score||||||
+- Score||||||
+Total||||||
+
+The best concept selected is 🥇  :
