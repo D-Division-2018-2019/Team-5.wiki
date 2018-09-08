@@ -5,7 +5,7 @@
 
 User Actions|Machine Actions|
 ----|-------|
-Switch On| Receive Signal from controlling device|
+Switch On| Receive signal from controlling device|
 ||Initiate the application|
 ||Pick the parcel|
 ||Place|
