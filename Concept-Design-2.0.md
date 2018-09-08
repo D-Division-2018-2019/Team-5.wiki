@@ -1,8 +1,8 @@
-# **_Use Case Diagram_**:
+# **_Use Case Diagram_**: 
 ![screenshot 2](https://user-images.githubusercontent.com/42571896/45250299-a2347280-b34d-11e8-845b-9d8769bc6032.png)
 
 
-# **_Use Cases_**:
+# **_Use Cases_**: 👨 
 
 User Actions|Machine Actions|
 ----|-------|
@@ -20,27 +20,27 @@ Switch Off|Stop|
 ||Stop|
 
 
-### **_Various Inputs and Outputs_**:
+### **_Various Inputs and Outputs_**: 🔧 
 Inputs|Outputs|
 ------|-------|
 Electricity| Mechanical Energy|
 Parcel|Parcel Placed|
 ON/OFF Signal|No. of balls placed|
 
-## **_Black Box_**:
+## **_Black Box_**: ☑️ 
 ![screenshot 1](https://user-images.githubusercontent.com/42571896/45250017-1835db00-b348-11e8-90b9-b27d1d24e8bb.png)
 
-## **_Glass Box_**:
+## **_Glass Box_**: 🗃 
 ![screenshot 19](https://user-images.githubusercontent.com/42635426/45250309-c55f2200-b34d-11e8-86be-8b28605691de.png)
 
 
 
-## **_Morphological Chart_**:
+## **_Morphological Chart_**: 📈 
 
 ![screenshot 6](https://user-images.githubusercontent.com/42497552/45249932-8b3e5200-b346-11e8-9b93-d923ab9f3301.png)
 
 
-## **_Concept Diagrams_** :
+## **_Concept Diagrams_** : 💭 
 
 ### Design 1:
 ![20180908_000800](https://user-images.githubusercontent.com/42497552/45249440-f6375b00-b33d-11e8-85a1-d4846762fa7e.jpg)
