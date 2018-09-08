@@ -1,6 +1,12 @@
 # **_Use Case Diagram_**
 ![screenshot 3](https://user-images.githubusercontent.com/42497552/45226055-914b1900-b2db-11e8-96bc-848da828a102.png)
 
+## **_List of functions_**
+1. Automatic
+2. Differentiate the colors
+3. Place balls in respective containers
+4. Display number of respective balls placed
+
 # **_Use Cases_**
 
 User Actions|Machine Actions|
