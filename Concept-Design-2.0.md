@@ -66,8 +66,8 @@ ON/OFF Signal|No. of balls placed|
 ![20180908_000800](https://user-images.githubusercontent.com/42497552/45249440-f6375b00-b33d-11e8-85a1-d4846762fa7e.jpg)
 * Cyclindrical Arm Robot.
 * 2 Jaw Gripper.
-* Night Vision.
-* Controlled through AUX cable and Tablet.
+* Colour Sensor.
+* Controlled through USB cable and Tablet.
 
 
 ### Design 4:
