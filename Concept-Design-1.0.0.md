@@ -77,6 +77,13 @@ ON/OFF Signal|No. of balls placed|
 * Needle Gripper.
 * Colour sensor.
 * Wifi Controlled.
+### Design 5: 💡 
+![img_20180908_131545](https://user-images.githubusercontent.com/42497276/45251828-652aa900-b36a-11e8-983e-346be4f61e02.jpg)
+
+* MARV Arm 2.0
+* 3 Jaw Gripper.
+* Colour sensor.
+* Bluetooth controlled.
 
 
 
