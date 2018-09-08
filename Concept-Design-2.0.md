@@ -39,13 +39,15 @@ ON/OFF Signal|No. of balls placed|
 
 
 ## **_Morphological Chart_**: 📈 
-![screenshot 7](https://user-images.githubusercontent.com/42497552/45250594-f80c1900-b353-11e8-80af-9e49e5aa2821.png)
+
+![screenshot 6](https://user-images.githubusercontent.com/42497552/45249932-8b3e5200-b346-11e8-9b93-d923ab9f3301.png)
 
 
 ## **_Concept Diagrams_** : 💭 
 
 ### Design 1:
-![20180908_000800](https://user-images.githubusercontent.com/42497552/45249440-f6375b00-b33d-11e8-85a1-d4846762fa7e.jpg)
+
+![20180908_000811](https://user-images.githubusercontent.com/42497552/45249517-2b907880-b33f-11e8-9401-261291fc9918.jpg)
 * Four bar linkage.
 * 3 Jaw gripper.
 * Colour sensor.
@@ -53,14 +55,14 @@ ON/OFF Signal|No. of balls placed|
 
 
 ### Design 2:
-![20180908_000806](https://user-images.githubusercontent.com/42497552/45249462-55956b00-b33e-11e8-8340-4172b15a8eb2.jpg)
+![20180908_000816](https://user-images.githubusercontent.com/42497552/45249523-55499f80-b33f-11e8-9e3a-69d9f6d78b18.jpg)
 * 3 Bar Linkage.
 * Plate Holder.
 * IR Sensor.
 * Joystick Controlled.
 
 ### Design 3:
-![20180908_000811](https://user-images.githubusercontent.com/42497552/45249517-2b907880-b33f-11e8-9401-261291fc9918.jpg)
+![20180908_000800](https://user-images.githubusercontent.com/42497552/45249440-f6375b00-b33d-11e8-85a1-d4846762fa7e.jpg)
 * Cyclindrical Arm Robot.
 * 2 Jaw Gripper.
 * Night Vision.
@@ -68,7 +70,8 @@ ON/OFF Signal|No. of balls placed|
 
 
 ### Design 4:
-![20180908_000816](https://user-images.githubusercontent.com/42497552/45249523-55499f80-b33f-11e8-9e3a-69d9f6d78b18.jpg)
+![20180908_000806](https://user-images.githubusercontent.com/42497552/45249462-55956b00-b33e-11e8-8340-4172b15a8eb2.jpg)
+
 * Delta Robotic Arm.
 * Needle Gripper.
 * Colour sensor.
