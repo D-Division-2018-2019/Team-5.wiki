@@ -18,13 +18,13 @@ Sl No.|Objectives|Weightage|
 
 Objectives|Design 1|Design 2|Design 3|Design 4|Design 5|
 ----------|--------|--------|--------|--------|--------|
-Package Safety||||||
-Battery Capacity||||||
-Speed||||||
-Portability||||||
-+Score||||||
--Score||||||
-Total||||||
+Package Safety| + | Datum | - | - - | + |
+Battery Capacity| - | Datum | - | - | - |
+Speed| - | Datum | - | - | - |
+Portability| + + | Datum | + | + | - |
++Score|15|0|3|3|9|
+-Score|-12|0|-19|-30|-15|
+Total|3|0|-16|-27|-6|
 
 
 
