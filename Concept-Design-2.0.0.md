@@ -45,7 +45,7 @@ Design Idea No.|Objective|Score Given|Justification|
  ||Portability|0|Datum||
 ||||||
 |3|Package Safety|-9|2 Claw gripper and multiple arm movements||
- ||Battery Capacity|-7|Due to TOO and FRO as well as front back movement of the arm more battery is consumed||
+ ||Battery Capacity|-7|Due to TO and FRO as well as front back movement of the arm more battery is consumed||
  ||Speed|-5|More actions are done hence more time is consumed||
  ||Portability|+3|Easily portable due to cylindrical arm design||
 ||||||
@@ -55,7 +55,7 @@ Design Idea No.|Objective|Score Given|Justification|
  ||Portability|+3|It can be portable||
 ||||||
 |5|Package Safety|+9|3 claw gripper assures more safety to package||
- ||Battery Capacity|-7|Hanging to and fro movement across the cylindrical rod may consume more battery||
+ ||Battery Capacity|-7|Hanging TO and FRO movement across the cylindrical rod may consume more battery||
  ||Speed|-5|As compared to Datum it takes more time due to picking operation done by robot||
  ||Portability|-3|The design is not portable||
 
