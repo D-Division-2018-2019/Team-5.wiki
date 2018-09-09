@@ -57,7 +57,7 @@ ON/OFF Signal|No. of balls placed|
 ### Design 2: 💡 
 ![img_20180908_104327](https://user-images.githubusercontent.com/42497276/45250622-ad3ed100-b354-11e8-9988-96af7647e4fe.jpg)
 
-* MARM robotic arm. .
+* MARV PLACING ROBOT .
 * Plate Holder.
 * IR Sensor.
 * Joystick Controlled.
