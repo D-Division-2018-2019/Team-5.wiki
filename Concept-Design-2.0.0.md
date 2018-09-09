@@ -49,7 +49,7 @@ Design Idea No.|Objective|Score Given|Justification|
  ||Speed|-5|More actions are done hence more time is consumed||
  ||Portability|+3|Easily portable due to cylindrical arm design||
 ||||||
-|4|Package Safety||||
+|4|Package Safety|-18|The machine turns round and round,parcel can be dropped sometimes||
  ||Battery Capacity||||
  ||Speed||||
  ||Portability||||
