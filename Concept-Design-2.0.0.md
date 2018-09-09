@@ -57,6 +57,6 @@ Design Idea No.|Objective|Score Given|Justification|
 |5|Package Safety|+9|3 claw gripper assures more safety to package||
  ||Battery Capacity|-7|Hanging to and fro movement across the cylindrical rod may consume more battery||
  ||Speed|-5|As compared to Datum it takes more time due to picking operation done by robot||
- ||Portability||||
+ ||Portability|-3|The design is not portable||
 
 
