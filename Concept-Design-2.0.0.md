@@ -50,9 +50,9 @@ Design Idea No.|Objective|Score Given|Justification|
  ||Portability|+3|Easily portable due to cylindrical arm design||
 ||||||
 |4|Package Safety|-18|The machine turns round and round,parcel can be dropped sometimes||
- ||Battery Capacity||||
- ||Speed||||
- ||Portability||||
+ ||Battery Capacity|-7|Delta robotic arm consumes more battery||
+ ||Speed|-3|As there is circular movement of the arm it may get out of control sometimes so lags in placing the parcel||
+ ||Portability|+3|It can be portable||
 ||||||
 |5|Package Safety||||
  ||Battery Capacity||||
