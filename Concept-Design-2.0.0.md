@@ -28,21 +28,21 @@ Total|3|0|-16|-27|-6|
 
 
 
-### **_The best concept selected is 🥇  :_**
+### **_The best concept selected is 🥇  :_** **_Design 1_**
 
 
 
 Design Idea No.|Objective|Score Given|Justification|
 ---------------|---------|-----------|-------------|
- |1|Package Safety||||
- ||Battery Capacity||||
- ||Speed||||
- ||Portability||||
+ |1|Package Safety|9|3 Claw gripper assures more safety to package||
+ ||Battery Capacity|-7|Due to simultaneous picking and placing more battery is consumed||
+ ||Speed|-5|More actions are done hence more time is consumed||
+ ||Portability|+6|Due to turning base it is easily portable||
  ||||||
-|2|Package Safety||||
- ||Battery Capacity||||
- ||Speed||||
- ||Portability||||
+|2|Package Safety|0|Datum||
+ ||Battery Capacity|0|Datum||
+ ||Speed|0|Datum||
+ ||Portability|0|Datum||
 ||||||
 |3|Package Safety||||
  ||Battery Capacity||||
