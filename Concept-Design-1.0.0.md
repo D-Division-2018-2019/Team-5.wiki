@@ -34,8 +34,8 @@ ON/OFF Signal|No. of balls placed|
 ![screenshot 3](https://user-images.githubusercontent.com/42571896/45251222-17a93e80-b360-11e8-9c33-c9afe59d1927.png)
 
 ## **_Glass Box_**: 🗃 
-![screenshot 22](https://user-images.githubusercontent.com/42635426/45250671-b9775e00-b355-11e8-9324-6cf56d3641fc.png)
 
+![screenshot 25](https://user-images.githubusercontent.com/42635426/45261543-142abb80-b423-11e8-9c59-44d1c89efaed.png)
 
 
 
