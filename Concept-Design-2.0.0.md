@@ -44,10 +44,10 @@ Design Idea No.|Objective|Score Given|Justification|
  ||Speed|0|Datum||
  ||Portability|0|Datum||
 ||||||
-|3|Package Safety||||
- ||Battery Capacity||||
- ||Speed||||
- ||Portability||||
+|3|Package Safety|-9|2 Claw gripper and multiple arm movements||
+ ||Battery Capacity|-7|Due to TOO and FRO as well as front back movement of the arm more battery is consumed||
+ ||Speed|-5|More actions are done hence more time is consumed||
+ ||Portability|+3|Easily Portable Due to Cylindrical Arm Design||
 ||||||
 |4|Package Safety||||
  ||Battery Capacity||||
