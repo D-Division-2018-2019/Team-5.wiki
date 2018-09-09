@@ -54,8 +54,8 @@ Design Idea No.|Objective|Score Given|Justification|
  ||Speed|-3|As there is circular movement of the arm it may get out of control sometimes so lags in placing the parcel||
  ||Portability|+3|It can be portable||
 ||||||
-|5|Package Safety||||
- ||Battery Capacity||||
+|5|Package Safety|+9|3 claw gripper assures more safety to package||
+ ||Battery Capacity|-7|Hanging to and fro movement across the cylindrical rod may consume more battery||
  ||Speed||||
  ||Portability||||
 
