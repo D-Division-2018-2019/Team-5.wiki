@@ -148,7 +148,7 @@ For more information please visit the link mentioned
 
 [[20](https://www.youtube.com/watch?v=aShaZYylmwU)]
 
-## Cost 🔢 5
+## Cost  💵 
 
 Sl No.|Commodity | Online Price Range| Retail Price Range| 
 ------|----------|-------------------|--------------------|  
