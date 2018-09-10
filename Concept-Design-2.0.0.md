@@ -28,7 +28,7 @@ Total|3|0|-16|-27|-6|
 
 
 
-### **_The best concept selected is 🥇  :_** **_Design 1_**
+### **_The best concept selected is :_** **_Design 1 🥇 _**
 
 
 
