@@ -4,7 +4,7 @@
 3. Speed
 4. Portability
 
-## **_Weightage Table_** 🏋️ 
+## **_Weightage Table_**  
 
 Sl No.|Objectives|Weightage|
 ------|--------|---------|
