@@ -4,7 +4,7 @@
 3. Speed
 4. Portability
 
-## **_Weightage Table_**  
+## **_Weightage Table_**   
 
 Sl No.|Objectives|Weightage|
 ------|--------|---------|
@@ -57,6 +57,6 @@ Design Idea No.|Objective|Score Given|Justification|
 |5|Package Safety|+9|3 claw gripper assures more safety to package||
  ||Battery Capacity|-7|Hanging TO and FRO movement across the cylindrical rod may consume more battery||
  ||Speed|-5|As compared to Datum it takes more time due to picking operation done by robot||
- ||Portability|-3|The design is not portable||
+ ||Portability|-3|The design is not easily portable due horizontal cylindrical arm design||
 
 
