@@ -1,1 +1,0 @@
-**_Welcome to the Team-5 wiki! 😄 _**
