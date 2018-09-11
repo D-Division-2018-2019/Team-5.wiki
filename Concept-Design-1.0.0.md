@@ -63,20 +63,23 @@ ON/OFF Signal|No. of balls placed|
 * IR Sensor.
 * Joystick Controlled.
 
-### Design 3: 💡 
-![20180908_000806](https://user-images.githubusercontent.com/42497552/45249462-55956b00-b33e-11e8-8340-4172b15a8eb2.jpg)
 
-* Delta Robotic Arm.
-* Needle Gripper.
-* Colour sensor.
-* Wifi Controlled.
-### Design 4: 💡 
+### Design 3: 💡 
 ![20180911_175525](https://user-images.githubusercontent.com/42497552/45360101-2efc5c00-b5ec-11e8-999b-d540d3c0b254.jpg)
 
 * MARV Sorter 1.0
 * Automatic Sorting System
 * Colour sensor.
 * Bluetooth & Arduino controlled.
+
+
+### Design 4: 💡 
+![20180908_000806](https://user-images.githubusercontent.com/42497552/45249462-55956b00-b33e-11e8-8340-4172b15a8eb2.jpg)
+
+* Delta Robotic Arm.
+* Needle Gripper.
+* Colour sensor.
+* Wifi Controlled.
 
 
 
