@@ -70,12 +70,12 @@ ON/OFF Signal|No. of balls placed|
 * Colour sensor.
 * Wifi Controlled.
 ### Design 4: 💡 
-![img_20180908_131545](https://user-images.githubusercontent.com/42497276/45251828-652aa900-b36a-11e8-983e-346be4f61e02.jpg)
+![20180911_175525](https://user-images.githubusercontent.com/42497552/45360101-2efc5c00-b5ec-11e8-999b-d540d3c0b254.jpg)
 
-* MARV Arm 2.0
-* 3 Jaw Gripper.
+* MARV Sorter 1.0
+* Automatic Sorting System
 * Colour sensor.
-* Bluetooth controlled.
+* Bluetooth & Arduino controlled.
 
 
 
