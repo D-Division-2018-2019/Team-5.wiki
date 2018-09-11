@@ -63,21 +63,13 @@ ON/OFF Signal|No. of balls placed|
 * Joystick Controlled.
 
 ### Design 3: 💡 
-![20180908_000800](https://user-images.githubusercontent.com/42497552/45249440-f6375b00-b33d-11e8-85a1-d4846762fa7e.jpg)
-* Cyclindrical Arm Robot.
-* 2 Jaw Gripper.
-* Colour Sensor.
-* Controlled through USB cable and Tablet.
-
-
-### Design 4: 💡 
 ![20180908_000806](https://user-images.githubusercontent.com/42497552/45249462-55956b00-b33e-11e8-8340-4172b15a8eb2.jpg)
 
 * Delta Robotic Arm.
 * Needle Gripper.
 * Colour sensor.
 * Wifi Controlled.
-### Design 5: 💡 
+### Design 4: 💡 
 ![img_20180908_131545](https://user-images.githubusercontent.com/42497276/45251828-652aa900-b36a-11e8-983e-346be4f61e02.jpg)
 
 * MARV Arm 2.0
