@@ -8,11 +8,12 @@ User Actions|Machine Actions|
 ----|-------|
 Switch On| Receive signal from controlling device|
 ||Initiate the application|
+||Look for parcel|
+||Identify Type|
 ||Pick the parcel|
 ||Place|
-||Count balls placed|
+||Count parcels placed|
 ||Look for new parcel|
-||Identify Type|
 ||Initiate|
 
 User Actions|Machine Actions|
@@ -26,9 +27,9 @@ Switch Off|Stop|
 ### **_Various Inputs and Outputs_**: 🔧 
 Inputs|Outputs|
 ------|-------|
-Electricity| Mechanical Energy|
+Electricity||
 Parcel|Parcel Placed|
-ON/OFF Signal|No. of balls placed|
+ON/OFF Signal|No. of parcels placed|
 
 ## **_Black Box_**: ☑️ 
 ![screenshot 3](https://user-images.githubusercontent.com/42571896/45251222-17a93e80-b360-11e8-9c33-c9afe59d1927.png)
