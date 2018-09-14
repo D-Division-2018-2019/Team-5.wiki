@@ -18,13 +18,13 @@ Sl No.|Objectives|Weightage|
 
 Objectives|Design 1|Design 2|Design 3|Design 4|
 ----------|--------|--------|--------|--------|
-Package Safety| + | Datum | - - | + |
+Package Safety| + | Datum | + | + |
 Battery Capacity| - | Datum| - | - |
 Speed| - | Datum | - | - |
 Portability| + + | Datum | + | - |
-+Score|15|0|3|9|
--Score|-12|0|-30|-15|
-Total|3|0|-27|-6|
++Score|15|0|12|9|
+-Score|-12|0|-21|-15|
+Total|3|0|-9|-6|
 
 
 
@@ -35,7 +35,7 @@ Total|3|0|-27|-6|
 Design Idea No.|Objective|Score Given|Justification|
 ---------------|---------|-----------|-------------|
  |1|Package Safety|9|3 Claw gripper assures more safety to package||
- ||Battery Capacity|-7|Due to simultaneous picking and placing more battery is consumed||
+ ||Battery Capacity|-7|Motor in this design will be needing a good amount of torque to execute all the functions properly||
  ||Speed|-5|More actions are done hence more time is consumed||
  ||Portability|+6|Due to turning base it is easily portable||
  ||||||
@@ -44,14 +44,14 @@ Design Idea No.|Objective|Score Given|Justification|
  ||Speed|0|Datum||
  ||Portability|0|Datum||
 ||||||
-|3|Package Safety|-18|The machine turns round and round,parcel can be dropped sometimes||
+|3|Package Safety|+9|Design assures good package safety since there isn't any picking action of parcels||
  ||Battery Capacity|-7|Delta robotic arm consumes more battery||
- ||Speed|-3|As there is circular movement of the arm it may get out of control sometimes so lags in placing the parcel||
- ||Portability|+3|It can be portable||
+ ||Speed|+3|Due to direct sorting concept this design overcomes all the time consumed in pick & place operations ||
+ ||Portability|-3|Design is not easily portable due to complex materials like inbuilt conveyer system||
 ||||||
-|4|Package Safety|+9|3 claw gripper assures more safety to package||
- ||Battery Capacity|-7|Hanging TO and FRO movement across the cylindrical rod may consume more battery||
- ||Speed|-5|As compared to Datum it takes more time due to picking operation done by robot||
- ||Portability|-3|The design is not easily portable due horizontal cylindrical arm design||
+|4|Package Safety|+9|DELTA robotic arm assures proper safety of package||
+ ||Battery Capacity|-7|Delta robotic arm consumes more battery as well as the motor needed to execute proper operation of concept will need a good amount of torque||
+ ||Speed|-5|Complex design of DELTA robotic arm ||
+ ||Portability|+3|The design is  easily portable||
 
 
