@@ -54,4 +54,11 @@ Design Idea No.|Objective|Score Given|Justification|
  ||Speed|-5|Complex design of DELTA robotic arm ||
  ||Portability|+3|The design is  easily portable||
 
+### **_Structure_**
+
+![screenshot 12](https://user-images.githubusercontent.com/42497552/45567032-2f0f8c80-b876-11e8-8ef1-1241e2ec38e9.png)
+
+
+
+
 
