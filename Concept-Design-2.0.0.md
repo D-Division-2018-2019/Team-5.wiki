@@ -18,13 +18,13 @@ Sl No.|Objectives|Weightage|
 
 Objectives|Design 1|Design 2|Design 3|Design 4|
 ----------|--------|--------|--------|--------|
-Package Safety| + | Datum | + | + |
-Battery Capacity| - | Datum| - | - |
-Speed| - | Datum | - | - |
-Portability| + + | Datum | + | - |
+Package Safety| + | Datum | - | + |
+Battery Capacity| - | Datum| + | - |
+Speed| - | Datum | + | - |
+Portability| + + | Datum |-- | - |
 +Score|15|0|12|9|
--Score|-12|0|-21|-15|
-Total|3|0|-9|-6|
+-Score|-12|0|-15|-15|
+Total|3|0|-3|-6|
 
 
 
@@ -45,9 +45,9 @@ Design Idea No.|Objective|Score Given|Justification|
  ||Portability|0|Datum||
 ||||||
 |3|Package Safety|+9|Design assures good package safety since there isn't any picking action of parcels||
- ||Battery Capacity|-7|Delta robotic arm consumes more battery||
- ||Speed|+3|Due to direct sorting concept this design overcomes all the time consumed in pick & place operations ||
- ||Portability|-3|Design is not easily portable due to complex materials like inbuilt conveyer system||
+ ||Battery Capacity|+7|Due to direct sorting concept this design overcomes all the battery consumed in pick & place operations ||
+ ||Speed|+5|Due to direct sorting concept this design overcomes all the time consumed in pick & place operations ||
+ ||Portability|-6|Design is not easily portable due to complex materials like inbuilt conveyer system||
 ||||||
 |4|Package Safety|+9|DELTA robotic arm assures proper safety of package||
  ||Battery Capacity|-7|Delta robotic arm consumes more battery as well as the motor needed to execute proper operation of concept will need a good amount of torque||
