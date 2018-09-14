@@ -44,7 +44,7 @@ Design Idea No.|Objective|Score Given|Justification|
  ||Speed|0|Datum||
  ||Portability|0|Datum||
 ||||||
-|3|Package Safety|+9|Design assures good package safety since there isn't any picking action of parcels||
+|3|Package Safety|-9|Design dosen't assures good package safety since there is direct sorting of parcels from height||
  ||Battery Capacity|+7|Due to direct sorting concept this design overcomes all the battery consumed in pick & place operations ||
  ||Speed|+5|Due to direct sorting concept this design overcomes all the time consumed in pick & place operations ||
  ||Portability|-6|Design is not easily portable due to complex materials like inbuilt conveyer system||
