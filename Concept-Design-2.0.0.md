@@ -21,10 +21,10 @@ Objectives|Design 1|Design 2|Design 3|Design 4|
 Package Safety| + | Datum | - | + |
 Battery Capacity| - | Datum| + | - |
 Speed| - | Datum | + | - |
-Portability| + + | Datum |-- | - |
-+Score|15|0|12|9|
--Score|-12|0|-15|-15|
-Total|3|0|-3|-6|
+Portability| + + | Datum |-- | +|
++Score|15|0|12|12|
+-Score|-12|0|-15|-10|
+Total|3|0|-3|2|
 
 
 
@@ -34,7 +34,7 @@ Total|3|0|-3|-6|
 
 Design Idea No.|Objective|Score Given|Justification|
 ---------------|---------|-----------|-------------|
- |1|Package Safety|9|3 Claw gripper assures more safety to package||
+ |1|Package Safety|+9|3 Claw gripper assures more safety to package||
  ||Battery Capacity|-7|Motor in this design will be needing a good amount of torque to execute all the functions properly||
  ||Speed|-5|More actions are done hence more time is consumed||
  ||Portability|+6|Due to turning base it is easily portable||
