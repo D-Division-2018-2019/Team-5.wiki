@@ -95,6 +95,18 @@ Design Idea No.|Objective|Score Given|Justification|
 
 ![screenshot 12](https://user-images.githubusercontent.com/42497552/45567032-2f0f8c80-b876-11e8-8ef1-1241e2ec38e9.png)
 
+### **_Subsystems List_**
+1) Bluetooth Unit.
+2) Picking Unit.
+3) Display Unit.
+4) Placing Unit.
+
+### **_Interaction Between Subsystems_**
+------------------------------------------
+**1) Bluetooth Unit.**
+
+
+
 
 
 
