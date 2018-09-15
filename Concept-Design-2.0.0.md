@@ -13,6 +13,41 @@ Sl No.|Objectives|Weightage|
 3|Speed|5|
 4|Portability|3|
 
+### Design 1: 💡 
+
+![20180908_000811](https://user-images.githubusercontent.com/42497552/45249517-2b907880-b33f-11e8-9401-261291fc9918.jpg)
+* Four bar linkage.
+* 3 Jaw gripper.
+* Colour sensor.
+* Bluetooth controlled.
+
+
+### Design 2: 💡 
+![img_20180908_104327](https://user-images.githubusercontent.com/42497276/45250622-ad3ed100-b354-11e8-9988-96af7647e4fe.jpg)
+
+* MARV PLACING ROBOT .
+* Plate Holder.
+* IR Sensor.
+* Joystick Controlled.
+
+
+### Design 3: 💡 
+![20180911_175525](https://user-images.githubusercontent.com/42497552/45360101-2efc5c00-b5ec-11e8-999b-d540d3c0b254.jpg)
+
+* MARV Sorter 1.0
+* Automatic Sorting System
+* Colour sensor.
+* Bluetooth & Arduino controlled.
+
+
+### Design 4: 💡 
+![20180908_000806](https://user-images.githubusercontent.com/42497552/45249462-55956b00-b33e-11e8-8340-4172b15a8eb2.jpg)
+
+* Delta Robotic Arm.
+* Needle Gripper.
+* Colour sensor.
+* Wifi Controlled.
+
 
 # **_PUGH CHART_** : 📈 
 
