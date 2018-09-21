@@ -92,8 +92,8 @@ Design Idea No.|Objective|Score Given|Justification|
  ||Portability|+3|The design is  easily portable||
 
 ### **_Clustering Of Subsystem_**
+![screenshot 15](https://user-images.githubusercontent.com/42497552/45903729-50d5ba00-be08-11e8-8ecf-8e044fa6c0ce.png)
 
-![screenshot 12](https://user-images.githubusercontent.com/42497552/45567032-2f0f8c80-b876-11e8-8ef1-1241e2ec38e9.png)
 
 ### **_Subsystems List_**
 1) Bluetooth Unit.
