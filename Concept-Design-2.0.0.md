@@ -57,15 +57,15 @@ Objectives|Design 1|Design 2|Design 3|Design 4|
 ----------|--------|--------|--------|--------|
 Package Safety| + | Datum | - | + |
 Battery Capacity| - | Datum| + | - |
-Speed| - | Datum | + | - |
+Speed| - | Datum | + | + |
 Portability| + + | Datum |-- | +|
-+Score|15|0|12|12|
--Score|-12|0|-15|-10|
-Total|3|0|-3|2|
++Score|15|0|12|17|
+-Score|-12|0|-15|-7|
+Total|3|0|-3|10|
 
 
 
-### **_The best concept selected is :_** **_Design 1 🥇_**
+### **_The best concept selected is :_** **_Design 4 🥇_**
 
 
 
@@ -88,7 +88,7 @@ Design Idea No.|Objective|Score Given|Justification|
 ||||||
 |4|Package Safety|+9|DELTA robotic arm assures proper safety of package||
  ||Battery Capacity|-7|Delta robotic arm consumes more battery as well as the motor needed to execute proper operation of concept will need a good amount of torque||
- ||Speed|-5|Complex design of DELTA robotic arm ||
+ ||Speed|+5|Due to high power of DELTA robot arm  process will be faster ||
  ||Portability|+3|The design is  easily portable||
 
 ### **_Clustering Of Subsystem_**
