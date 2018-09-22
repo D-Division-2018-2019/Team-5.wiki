@@ -126,19 +126,16 @@ BLUETOOTH UNIT to PLACING UNIT ( data )-Data is showed in a form of message thro
 
 Picking Unit||Bluetooth unit|Display Unit|Placing Unit|
 ---------------|---------|-----------|-------------|-------------|
-||MATERIAL|1|0|1|
+||MATERIAL|0|0|1|
 ||DATA|1|1|1|
 ||ENERGY|0|0|0|
-||SPATIAL ARRANGEMENT|0|0|1|
+||SPATIAL ARRANGEMENT|0|0|0|
 
 ### **JUSTIFICATION**
-PICKING UNIT to  UNIT ( material )-Command is given by bluetooth to place the material.
 
-PICKING UNIT to PICKING UNIT ( data )-Data is supplied to the robot by bluetooth for the action to pick the parcel.
+PICKING UNIT to DISPLAY UNIT ( data )-Data is shown in the form of message through Bluetooth after picking the parcel.
 
-PICKING UNIT to DISPLAY UNIT ( data )-Data is showed in a form of message through bluetooth that the parcel is picked.
-
-PICKING UNIT to PLACING UNIT ( data )-Data is showed in a form of message through bluetooth that the parcel is placed
+PICKING UNIT to DISPLAY UNIT ( data )-Data is showed in a form of message through bluetooth that the parcel is placed.
 
 
 
