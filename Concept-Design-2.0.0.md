@@ -122,7 +122,7 @@ BLUETOOTH UNIT to DISPLAY UNIT ( data )-Data is showed in a form of message thro
 BLUETOOTH UNIT to PLACING UNIT ( data )-Data is showed in a form of message through bluetooth that the parcel is placed.
 
 
-**1) Picking Unit.**
+**2) Picking Unit.**
 
 Picking Unit||Bluetooth unit|Display Unit|Placing Unit|
 ---------------|---------|-----------|-------------|-------------|
