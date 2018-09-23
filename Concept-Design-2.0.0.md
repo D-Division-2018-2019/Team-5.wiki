@@ -137,5 +137,22 @@ PICKING UNIT to DISPLAY UNIT ( data )-Data is shown in the form of message throu
 
 PICKING UNIT to DISPLAY UNIT ( data )-Data is showed in a form of message through bluetooth that the parcel is placed.
 
+**3) Display Unit.**
+
+ Display Unit||Bluetooth unit|Picking Unit|Placing Unit|
+---------------|---------|-----------|-------------|-------------|
+||MATERIAL|0|0|0|
+||DATA|0|1|1|
+||ENERGY|0|0|0|
+||SPATIAL ARRANGEMENT|0|0|0|
+
+### **JUSTIFICATION**
+
+DISPLAY UNIT to PICKING UNIT ( data )-Data is shown in the form of message through Display after picking the parcel.
+
+DISPLAY UNIT to PLACING UNIT ( data )-Data is showed in a form of message through Display that the parcel is placed.
+
+
+
 
 
