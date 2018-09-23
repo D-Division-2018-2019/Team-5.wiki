@@ -101,9 +101,9 @@ Design Idea No.|Objective|Score Given|Justification|
 3) Display Unit.
 4) Placing Unit.
 
-### **_Interaction Between Subsystems_**
+### **_INTERACTION BETWEEN SUBSYSTEMS_**
 ------------------------------------------
-**1) Bluetooth Unit.**
+**1) BLUETOOTH UNIT.**
 
 Bluetooth Unit||Picking unit|Display Unit|Placing Unit|
 ---------------|---------|-----------|-------------|-------------|
@@ -113,16 +113,16 @@ Bluetooth Unit||Picking unit|Display Unit|Placing Unit|
 ||SPATIAL ARRANGEMENT|0|0|0|
 
 ### **JUSTIFICATION**
-BLUETOOTH UNIT to PLACING UNIT ( material )-Command is given by bluetooth to place the material.
+BLUETOOTH UNIT to PLACING UNIT ( MATERIAL )-Command is given by bluetooth to place the material.
 
-BLUETOOTH UNIT to PICKING UNIT ( data )-Data is supplied to the robot by bluetooth for the action to pick the parcel.
+BLUETOOTH UNIT to PICKING UNIT ( DATA )-Data is supplied to the robot by bluetooth for the action to pick the parcel.
 
-BLUETOOTH UNIT to DISPLAY UNIT ( data )-Data is showed in a form of message through bluetooth that the parcel is picked.
+BLUETOOTH UNIT to DISPLAY UNIT ( DATA )-Data is showed in a form of message through bluetooth that the parcel is picked.
 
-BLUETOOTH UNIT to PLACING UNIT ( data )-Data is showed in a form of message through bluetooth that the parcel is placed.
+BLUETOOTH UNIT to PLACING UNIT ( DATA )-Data is showed in a form of message through bluetooth that the parcel is placed.
 
 
-**2) Picking Unit.**
+**2) PICKING UNIT.**
 
 Picking Unit||Bluetooth unit|Display Unit|Placing Unit|
 ---------------|---------|-----------|-------------|-------------|
@@ -133,11 +133,11 @@ Picking Unit||Bluetooth unit|Display Unit|Placing Unit|
 
 ### **JUSTIFICATION**
 
-PICKING UNIT to DISPLAY UNIT ( data )-Data is shown in the form of message through Bluetooth after picking the parcel.
+PICKING UNIT to DISPLAY UNIT ( DATA )-Data is shown in the form of message through Bluetooth after picking the parcel.
 
-PICKING UNIT to DISPLAY UNIT ( data )-Data is showed in a form of message through bluetooth that the parcel is placed.
+PICKING UNIT to DISPLAY UNIT ( DATA )-Data is showed in a form of message through bluetooth that the parcel is placed.
 
-**3) Display Unit.**
+**3) DISPLAY UNIT.**
 
  Display Unit||Bluetooth unit|Picking Unit|Placing Unit|
 ---------------|---------|-----------|-------------|-------------|
@@ -148,9 +148,24 @@ PICKING UNIT to DISPLAY UNIT ( data )-Data is showed in a form of message throug
 
 ### **JUSTIFICATION**
 
-DISPLAY UNIT to PICKING UNIT ( data )-Data is shown in the form of message through Display after picking the parcel.
+DISPLAY UNIT to PICKING UNIT ( DATA )-Data is shown in the form of message through Display after picking the parcel.
 
-DISPLAY UNIT to PLACING UNIT ( data )-Data is showed in a form of message through Display that the parcel is placed.
+DISPLAY UNIT to PLACING UNIT ( DATA )-Data is showed in a form of message through Display that the parcel is placed.
+
+**3) PLACING UNIT.**
+
+ Placing Unit||Bluetooth unit|Picking Unit|Display Unit|
+---------------|---------|-----------|-------------|-------------|
+||MATERIAL|1|0|1|
+||DATA|1|0|1|
+||ENERGY|0|0|0|
+||SPATIAL ARRANGEMENT|0|0|0|
+
+### **JUSTIFICATION**
+
+PLACING UNIT to BLUETOOTH UNIT ( DATA )-Data is sent to the bluetooth device after placing the parcel.
+
+PLACING UNIT to DISPLAY UNIT ( DATA )-Data is showed in a form of message through Display that the parcel is placed.
 
 
 
