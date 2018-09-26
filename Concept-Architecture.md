@@ -38,36 +38,40 @@ DELTA ROBOT'S BODY||Jaw Gripper|Controlling and Interfacing |Conveyor Belt|
 
 ### **JUSTIFICATION**
 
-DELTA ROBOT'S BODY to Jaw Gripper ( DATA )-when the parcel is held by the jaw gripper there are sensors which sense and send the signal to the body of the delta robot.
+DELTA ROBOT'S BODY to Jaw Gripper ( MATERIAL )-The parcel is held by the jaw and the delta arm holds the jaw.
+
+DELTA ROBOT'S BODY to Conveyor Belt ( MATERIAL )-The parcel is picked up from conveyor belt by the help of delta arm and the jaw gripper hence there is flow of material.
+
+DELTA ROBOT'S BODY to Jaw Gripper ( DATA )-When the parcel is held by the jaw gripper there are sensors which sense and send the signal to the body of the delta robot.
 
 DELTA ROBOT'S BODY to Controlling and Interfacing ( DATA )-When the parcel is detected it has to be placed in the specific box hence there is the role of controlling and interfacing unit.
 
-**3) DISPLAY UNIT.**
+**3) CONTROLLING and INTERFACING.**
 
- Display Unit||Bluetooth unit|Picking Unit|Placing Unit|
+ CONTROLLING and INTERFACING||Jaw Gripper|Delta Robot's Body|Conveyor Belt|
 ---------------|---------|-----------|-------------|-------------|
 ||MATERIAL|0|0|0|
-||DATA|0|1|1|
+||DATA|1|1|0|
 ||ENERGY|0|0|0|
 ||SPATIAL ARRANGEMENT|0|0|0|
 
 ### **JUSTIFICATION**
 
-DISPLAY UNIT to PICKING UNIT ( DATA )-Data is shown in the form of message through Display after picking the parcel.
+CONTROLLING and INTERFACING UNIT to JAW GRIPPER ( DATA )-The data is sent to the jaw gripper to detect, hold and drop the parcel whenever the user sends the input.
 
-DISPLAY UNIT to PLACING UNIT ( DATA )-Data is showed in a form of message through Display that the parcel is placed.
+CONTROLLING and INTERFACING UNIT to DELTA ROBOT'S BODY ( DATA )-The data is sent to the body of the robot to move and pick and place the parcel as the user wants.
 
-**4) PLACING UNIT.**
+**4) CONVEYOR BELT.**
 
- Placing Unit||Bluetooth unit|Picking Unit|Display Unit|
+CONVEYOR BELT||Jaw Gripper|Delta Robot's Body|Controlling and Interfacing|
 ---------------|---------|-----------|-------------|-------------|
-||MATERIAL|1|0|1|
-||DATA|1|0|1|
+||MATERIAL|1|1|0|
+||DATA|0|0|0|
 ||ENERGY|0|0|0|
 ||SPATIAL ARRANGEMENT|0|0|0|
 
 ### **JUSTIFICATION**
 
-PLACING UNIT to BLUETOOTH UNIT ( DATA )-Data is sent to the bluetooth device after placing the parcel.
+CONVEYOR BELT to JAW GRIPPER (  MATERIAL )-The parcel is picked up by jaw gripper from the conveyor belt.
 
-PLACING UNIT to DISPLAY UNIT ( DATA )-Data is showed in a form of message through Display that the parcel is placed.
+CONVEYOR BELT to DELTA ROBOT'S BODY (  MATERIAL )-The parcel is held by the delta robotic arm which has been picked up from the conveyor belt.
