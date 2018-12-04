@@ -4,16 +4,15 @@
 
 
 ### **_Subsystems List_**
-1) Jaw Gripper.
+1) Suction
 2) Delta Robot Body.
 3) Controlling and Interfacing.
-4) Conveyor Belt.
 
 ### **_INTERACTION BETWEEN SUBSYSTEMS_**
 ------------------------------------------
-**1) JAW GRIPPER.**
+**1) SUCTION.**
 
-JAW GRIPPER||Delta Robot's Body|Controlling and Interfacing |
+Suction||Delta Robot's Body|Controlling and Interfacing |
 ---------------|---------|-----------|-------------|
 ||MATERIAL|1|0|
 ||DATA|0|1|
@@ -21,14 +20,14 @@ JAW GRIPPER||Delta Robot's Body|Controlling and Interfacing |
 ||SPATIAL ARRANGEMENT|0|0|
 
 ### **JUSTIFICATION**
-Suction to DELTA ROBOT'S BODY ( MATERIAL )-The jaw is attached to the body of the robot hence when the jaw picks up the parcel the parcel is has a connection with the robot's body.
+Suction to DELTA ROBOT'S BODY ( MATERIAL )-The suction cup is attached to the body of the robot hence when the jaw picks up the parcel the parcel is has a connection with the robot's body.
 
-Suction to Controlling and Interfacing ( DATA )-Data is supplied to the jaw gripper from the controlling and the interfacing unit to sense the parcel hold it and finally place it.
+Suction to Controlling and Interfacing ( DATA )-Data is supplied to the Suction from the controlling and the interfacing unit to sense the parcel hold it and finally place it.
 
 
 **2)DELTA ROBOT'S BODY.**
 
-DELTA ROBOT'S BODY||Jaw Gripper|Controlling and Interfacing |
+DELTA ROBOT'S BODY||Suction|Controlling and Interfacing |
 ---------------|---------|-----------|-------------|
 ||MATERIAL|1|0|
 ||DATA|1|1|
@@ -37,15 +36,15 @@ DELTA ROBOT'S BODY||Jaw Gripper|Controlling and Interfacing |
 
 ### **JUSTIFICATION**
 
-DELTA ROBOT'S BODY to Suction ( MATERIAL )-The parcel is held by the jaw and the delta arm holds the jaw.
+DELTA ROBOT'S BODY to Suction ( MATERIAL )-The parcel is held by the Suction Cup and the delta arm holds the jaw.
 
-DELTA ROBOT'S BODY to Suction ( DATA )-When the parcel is held by the jaw gripper there are sensors which sense and send the signal to the body of the delta robot.
+DELTA ROBOT'S BODY to Suction ( DATA )-When the parcel is held by the Suction there are sensors which sense and send the signal to the body of the delta robot.
 
 DELTA ROBOT'S BODY to Controlling and Interfacing ( DATA )-When the parcel is detected it has to be placed in the specific box hence there is the role of controlling and interfacing unit.
 
 **3) CONTROLLING and INTERFACING.**
 
- CONTROLLING and INTERFACING||Jaw Gripper|Delta Robot's Body|Conveyor Belt|
+ CONTROLLING and INTERFACING||Suction|Delta Robot's Body|Conveyor Belt|
 ---------------|---------|-----------|-------------|-------------|
 ||MATERIAL|0|0|0|
 ||DATA|1|1|0|
@@ -54,7 +53,7 @@ DELTA ROBOT'S BODY to Controlling and Interfacing ( DATA )-When the parcel is de
 
 ### **JUSTIFICATION**
 
-CONTROLLING and INTERFACING UNIT to Suction ( DATA )-The data is sent to the jaw gripper to detect, hold and drop the parcel whenever the user sends the input.
+CONTROLLING and INTERFACING UNIT to Suction ( DATA )-The data is sent to the Suction to detect, hold and drop the parcel whenever the user sends the input.
 
 CONTROLLING and INTERFACING UNIT to DELTA ROBOT'S BODY ( DATA )-The data is sent to the body of the robot to move and pick and place the parcel as the user wants.
 
