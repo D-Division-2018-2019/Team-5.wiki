@@ -11,17 +11,17 @@
 
 SrNo.|Part Name|Material Used|Description|Quantity|Fabricaton|
 -----|---------|-------------|-----------|--------|----------|
-1.|Arduino Uno||Used to control the robot|1|----------|
-2.|USB Cable A to B||Connection of Arduino with LAPTOP|1|----------|
-3.|Battery Eliminator|Metal|Power supply|1|----------|
-4.|Bolt|Metal|2mm*25mm|12|----------|
-5.|Nut|Metal|2mm|12|----------|
-6.|Bolt|Metal|3mm*25mm|6|----------|
-7.|Bolt|Metal|3mm*40mm|3|----------|
-8.|Nut|Metal|3mm|9|----------|
-9.|Standard Breadboard|-------------|150*50*100*|1|----------|
-10.|Jumper Wires Pack M/M|Copper & Plastic|50mm Wires |2|----------|
-11.|Jumper Wires Pack M/F|Copper & Plastic|50mm Wires |1|----------|
+1.|Arduino Uno||Used to control the robot|1||
+2.|USB Cable A to B||Connection of Arduino with LAPTOP|1||
+3.|Battery Eliminator|Metal|Power supply|1||
+4.|Bolt|Metal|2mm*25mm|12||
+5.|Nut|Metal|2mm|12||
+6.|Bolt|Metal|3mm*25mm|6||
+7.|Bolt|Metal|3mm*40mm|3||
+8.|Nut|Metal|3mm|9||
+9.|Standard Breadboard||150*50*100*|1||
+10.|Jumper Wires Pack M/M|Copper & Plastic|50mm Wires |2||
+11.|Jumper Wires Pack M/F|Copper & Plastic|50mm Wires |1||
 
 ## 3D Model: 💻 
 ![screenshot 50](https://user-images.githubusercontent.com/42497552/49460509-77a46980-f817-11e8-9b30-deea0a107bf2.png)
