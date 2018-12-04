@@ -1,6 +1,6 @@
 # **_Sprint Planning_**
 
-## Flow Chart:
+## Flow Chart: 🔗 
 ![screenshot 47](https://user-images.githubusercontent.com/42497552/49459919-2e074f00-f816-11e8-9971-d21287c1da60.png)
 ### Flow Chart for Servo function.
 
