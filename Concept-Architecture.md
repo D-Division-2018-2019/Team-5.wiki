@@ -62,20 +62,12 @@ CONTROLLING and INTERFACING UNIT to JAW GRIPPER ( DATA )-The data is sent to the
 
 CONTROLLING and INTERFACING UNIT to DELTA ROBOT'S BODY ( DATA )-The data is sent to the body of the robot to move and pick and place the parcel as the user wants.
 
-**4) CONVEYOR BELT.**
-
-CONVEYOR BELT||Jaw Gripper|Delta Robot's Body|Controlling and Interfacing|
----------------|---------|-----------|-------------|-------------|
-||MATERIAL|1|1|0|
-||DATA|0|0|0|
-||ENERGY|0|0|0|
-||SPATIAL ARRANGEMENT|0|0|0|
-
-### **JUSTIFICATION**
-
-CONVEYOR BELT to JAW GRIPPER (  MATERIAL )-The parcel is picked up by jaw gripper from the conveyor belt.
-
-CONVEYOR BELT to DELTA ROBOT'S BODY (  MATERIAL )-The parcel is held by the delta robotic arm which has been picked up from the conveyor belt.
+## Sprints 
+NO.|Sprint Name|
+---|-----------|
+1|DELTA ROBOT BODY|
+2|SUCTION|
+3|INTERFACE|
 
 Sprint 2:-
 
