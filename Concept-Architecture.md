@@ -76,3 +76,7 @@ CONVEYOR BELT||Jaw Gripper|Delta Robot's Body|Controlling and Interfacing|
 CONVEYOR BELT to JAW GRIPPER (  MATERIAL )-The parcel is picked up by jaw gripper from the conveyor belt.
 
 CONVEYOR BELT to DELTA ROBOT'S BODY (  MATERIAL )-The parcel is held by the delta robotic arm which has been picked up from the conveyor belt.
+
+Sprint 2:-
+
+It was about actual picking and placing of the parcel. It is done by the suction pump. We have taken a air pump which is used to fill air in the car tyres. by reversing the mechanism we made it to create a vacccum. By placing of that vaccum near a suction cup we are able to pick the object and we can control the working of the pump by connecting it to a relay.
