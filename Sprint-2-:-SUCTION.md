@@ -1,6 +1,6 @@
 # **_Sprint Planning_**:
 
-## Flow Chart:
+## Flow Chart: 🔗 
 ![screenshot 49](https://user-images.githubusercontent.com/42497552/49460849-56904880-f818-11e8-943f-dc1fd15a5cd5.png)
 Flow Chart for Suction function.
 
