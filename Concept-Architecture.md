@@ -64,6 +64,3 @@ NO.|Sprint Name|
 2|SUCTION|
 3|INTERFACE|
 
-Sprint 2:-
-
-It was about actual picking and placing of the parcel. It is done by the suction pump. We have taken a air pump which is used to fill air in the car tyres. by reversing the mechanism we made it to create a vacccum. By placing of that vaccum near a suction cup we are able to pick the object and we can control the working of the pump by connecting it to a relay.
