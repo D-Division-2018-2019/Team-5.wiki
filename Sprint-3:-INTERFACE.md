@@ -35,6 +35,7 @@ SrNo.|Part Name|Material Used|Description|Quantity|Fabricaton|
 This sprint had integration of both the sprints using alluminium rod and sainless stell bars for support.
 
 # **_Sprint Testing_**
-We just had to check the entire working of integratied system, however in just 1 attempt the entire bot wasa ready.
-### Delta Robotic ARM  was a success!!!! 
+We just had to check the entire working of integratied system, however in just 1 attempt the entire bot was ready.
+### _Delta Robotic Arm_  
+was a success!!!! 
 
