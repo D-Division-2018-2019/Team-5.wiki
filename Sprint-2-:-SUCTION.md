@@ -17,3 +17,5 @@ SrNo.|Part Name|Material Used|Description|Quantity|Fabricaton|
 4.|Relay Module||Standard Relay Module|1||
 5.|Jumper Wires Pack M/M|Copper & Plastic|50mm Wires |2||
 6.|Jumper Wires Pack M/F|Copper & Plastic|50mm Wires |1||
+
+It is about actual picking and placing of the parcel. It is done by the suction pump. We have taken a air pump which is used to fill air in the car tyres. by reversing the mechanism we made it to create a vacccum. By placing of that vaccum near a suction cup we are able to pick the object and we can control the working of the pump by connecting it to a relay.
