@@ -26,5 +26,11 @@ SrNo.|Part Name|Material Used|Description|Quantity|Fabricaton|
 ## 3D Model: 💻 
 ![screenshot 50](https://user-images.githubusercontent.com/42497552/49460509-77a46980-f817-11e8-9b30-deea0a107bf2.png)
 
+# **_Sprint Building_**
 The body of delta robot mainly consists of the top and the arms arms and the top are connected to 3 motors. The 3 motors are kept in equilateral position on the top and the arms are connected to the motors. The arms and the top have a cdertain angle for working. The motors are are connected to aurdino UNO. The motors are 180deg metal servo motors. The arms move as programmed in our case to and fro vertically so picking action takes place and horizontally 2 are kept constant and one is moved so that placing action takes place. 
- 
+
+# **_Sprint Testing_**
+First we used the normal servo motors ,but it didnt work, so we used metal servo motors.The main challenge was setting the angles, how much shall the arm move.
+Also we failed the testing of moving the robot right as well as left,but the robot was just moving to and fro
+but finally we achieved success 
+
