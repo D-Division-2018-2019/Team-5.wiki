@@ -31,3 +31,10 @@ SrNo.|Part Name|Material Used|Description|Quantity|Fabricaton|
 ### 3D Modeling: 💻 
 ![screenshot 51](https://user-images.githubusercontent.com/42497552/49461605-0f0abc00-f81a-11e8-8d87-630fad149202.png)
 
+# **_Sprint Design_**
+This sprint had integration of both the sprints using alluminium rod and sainless stell bars for support.
+
+# **_Sprint Testing_**
+We just had to check the entire working of integratied system, however in just 1 attempt the entire bot wasa ready.
+### Delta Robotic ARM  was a success!!!! 
+
